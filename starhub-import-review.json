@@ -3,7 +3,7 @@
   "sourceFile": "aloc-questions-2027-chapter-1-revised.json",
   "sourceBlobSha": "cd8f25b0ec4cd94780bf5c70d48532dbb6adc4bb",
   "description": "StarHub questions excluded from the combined Weekly CBT subject banks because of incomplete/nonstandard options, invalid answer keys, or exact duplicate stems already present in the original Weekly banks. Review and repair before importing.",
-  "count": 17,
+  "count": 16,
   "records": [
     {
       "subject": "accounting",
@@ -708,67 +708,6 @@
         "examType": "waec",
         "subject": "economics",
         "year": 2001,
-        "educationLevel": "senior_secondary",
-        "classLevel": null,
-        "section": null,
-        "imageUrl": null,
-        "questionNumber": 5,
-        "country": "NG",
-        "category": "others",
-        "institution": null,
-        "state": null,
-        "provenance": {
-          "contentSource": "historical",
-          "licenseType": null,
-          "isLicensed": false,
-          "validationScore": null,
-          "generatorVersion": null,
-          "batchRequestId": null,
-          "reviewStatus": "approved",
-          "curriculumMapping": null,
-          "isGapFill": false
-        },
-        "metadata": {
-          "topic": "microeconomics",
-          "subtopic": "wage-interest-profit-theories",
-          "difficultyScore": 1,
-          "estimatedTime": 10,
-          "tags": [
-            "economics",
-            "microeconomics",
-            "wage-interest-profit-theories"
-          ],
-          "learningObjectives": [
-            "understanding of the basis for rational economic decisions"
-          ],
-          "curriculumAlignment": "WAEC-SS3-ECONOMICS-MICROECONOMICS",
-          "classificationConfidence": 0.9,
-          "needsReview": false
-        },
-        "exam": "waec"
-      }
-    },
-    {
-      "subject": "economics",
-      "starhubId": "24317955-8fcf-42b1-b5c2-974cf470459d",
-      "year": 2003,
-      "examType": "waec",
-      "reason": [
-        "duplicate_of_existing_weekly_question"
-      ],
-      "question": {
-        "id": "24317955-8fcf-42b1-b5c2-974cf470459d",
-        "text": "The reward for labour is",
-        "options": {
-          "A": "wages",
-          "B": "profit",
-          "C": "rend",
-          "D": "dividends"
-        },
-        "correctAnswer": "A",
-        "examType": "waec",
-        "subject": "economics",
-        "year": 2003,
         "educationLevel": "senior_secondary",
         "classLevel": null,
         "section": null,
