@@ -1311,7 +1311,7 @@ function renderQuestion() {
     /* Display original publisher question illustrations when supplied. */
     if (
         typeof question.imageUrl === "string" &&
-        /^https?:\\/\\//i.test(question.imageUrl)
+        /^https?:\/\//i.test(question.imageUrl)
     ) {
         const questionImage =
             document.createElement("img");
