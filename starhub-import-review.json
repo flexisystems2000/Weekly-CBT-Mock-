@@ -1,0 +1,813 @@
+{
+  "sourceRepository": "flexisystems2000/StarHub-WAEC-Mock",
+  "sourceFile": "aloc-questions-2027-chapter-1-revised.json",
+  "sourceBlobSha": "cd8f25b0ec4cd94780bf5c70d48532dbb6adc4bb",
+  "description": "StarHub questions excluded from the combined Weekly CBT subject banks because of incomplete/nonstandard options, invalid answer keys, or exact duplicate stems already present in the original Weekly banks. Review and repair before importing.",
+  "count": 17,
+  "records": [
+    {
+      "subject": "accounting",
+      "starhubId": "734de33c-8c2a-4f0e-aa43-2169947cd38a",
+      "year": 2010,
+      "examType": "post_utme",
+      "reason": [
+        "incomplete_or_nonstandard_options"
+      ],
+      "question": {
+        "id": "734de33c-8c2a-4f0e-aa43-2169947cd38a",
+        "text": "Money set aside for the saving of business overheads    is    referred    to",
+        "options": {
+          "A": "Capital Expenditure",
+          "B": "Revenue  Expenditure",
+          "C": "Revenue receipts"
+        },
+        "correctAnswer": "C",
+        "examType": "post_utme",
+        "subject": "accounting",
+        "year": 2010,
+        "educationLevel": "senior_secondary",
+        "classLevel": null,
+        "section": null,
+        "imageUrl": null,
+        "questionNumber": 14,
+        "country": "NG",
+        "category": "others",
+        "institution": null,
+        "state": null,
+        "provenance": {
+          "contentSource": "historical",
+          "licenseType": null,
+          "isLicensed": false,
+          "validationScore": null,
+          "generatorVersion": null,
+          "batchRequestId": null,
+          "reviewStatus": "approved",
+          "curriculumMapping": null,
+          "isGapFill": false
+        },
+        "metadata": {
+          "topic": "cost-accounting",
+          "subtopic": "overhead-costing",
+          "difficultyScore": 1,
+          "estimatedTime": 20,
+          "tags": [
+            "accounting",
+            "cost-accounting",
+            "overhead-costing",
+            "marginal-costing",
+            "budgeting",
+            "variance-analysis"
+          ],
+          "learningObjectives": [],
+          "curriculumAlignment": "ACCOUNTING-COST-ACCOUNTING",
+          "classificationConfidence": 0.8,
+          "needsReview": false
+        },
+        "exam": "post_utme"
+      }
+    },
+    {
+      "subject": "biology",
+      "starhubId": "c3d9bbd6-b92b-4a8d-9bde-ecf622c675c4",
+      "year": 2005,
+      "examType": "jamb",
+      "reason": [
+        "incomplete_or_nonstandard_options"
+      ],
+      "question": {
+        "id": "c3d9bbd6-b92b-4a8d-9bde-ecf622c675c4",
+        "text": "An evidence of a common ancestry for fishes, amphibians, reptiles, birds and mammals is the",
+        "options": {
+          "A": "possession of wings by bird and bats",
+          "B": "cold-bloodedness of fishes, amphibians and reptiles",
+          "C": "presence of gill clefts in vertebrate embryos"
+        },
+        "correctAnswer": "C",
+        "examType": "jamb",
+        "subject": "biology",
+        "year": 2005,
+        "educationLevel": "senior_secondary",
+        "classLevel": null,
+        "section": null,
+        "imageUrl": null,
+        "questionNumber": 38,
+        "country": "NG",
+        "category": "others",
+        "institution": null,
+        "state": null,
+        "provenance": {
+          "contentSource": "historical",
+          "licenseType": null,
+          "isLicensed": false,
+          "validationScore": null,
+          "generatorVersion": null,
+          "batchRequestId": null,
+          "reviewStatus": "approved",
+          "curriculumMapping": null,
+          "isGapFill": false
+        },
+        "exam": "jamb"
+      }
+    },
+    {
+      "subject": "biology",
+      "starhubId": "e3496409-94a7-459c-8c74-9af56f822d52",
+      "year": 2006,
+      "examType": "jamb",
+      "reason": [
+        "incomplete_or_nonstandard_options",
+        "invalid_answer_key"
+      ],
+      "question": {
+        "id": "e3496409-94a7-459c-8c74-9af56f822d52",
+        "text": "The evidence that supports the advancement of  fern over mosses is derived from",
+        "options": {
+          "A": "biochemical similarities",
+          "C": "physiological records",
+          "D": "molecular records"
+        },
+        "correctAnswer": "B",
+        "examType": "jamb",
+        "subject": "biology",
+        "year": 2006,
+        "educationLevel": "senior_secondary",
+        "classLevel": null,
+        "section": null,
+        "imageUrl": null,
+        "questionNumber": 30,
+        "country": "NG",
+        "category": "others",
+        "institution": null,
+        "state": null,
+        "provenance": {
+          "contentSource": "historical",
+          "licenseType": null,
+          "isLicensed": false,
+          "validationScore": null,
+          "generatorVersion": null,
+          "batchRequestId": null,
+          "reviewStatus": "approved",
+          "curriculumMapping": null,
+          "isGapFill": false
+        },
+        "exam": "jamb"
+      }
+    },
+    {
+      "subject": "biology",
+      "starhubId": "f79b36d1-8bb9-4070-9df1-8ff9eb2dff27",
+      "year": 2011,
+      "examType": "jamb",
+      "reason": [
+        "incomplete_or_nonstandard_options"
+      ],
+      "question": {
+        "id": "f79b36d1-8bb9-4070-9df1-8ff9eb2dff27",
+        "text": "Millet, sorghum, maize and onions are common crops grown in Nigerian in the  (a) Sudan savanna",
+        "options": {
+          "A": "montane forests",
+          "B": "Sahel savanna",
+          "C": "Tropical rainforests"
+        },
+        "correctAnswer": "A",
+        "examType": "jamb",
+        "subject": "biology",
+        "year": 2011,
+        "educationLevel": "senior_secondary",
+        "classLevel": null,
+        "section": null,
+        "imageUrl": null,
+        "questionNumber": 34,
+        "country": "NG",
+        "category": "others",
+        "institution": null,
+        "state": null,
+        "provenance": {
+          "contentSource": "historical",
+          "licenseType": null,
+          "isLicensed": false,
+          "validationScore": null,
+          "generatorVersion": null,
+          "batchRequestId": null,
+          "reviewStatus": "approved",
+          "curriculumMapping": null,
+          "isGapFill": false
+        },
+        "exam": "jamb"
+      }
+    },
+    {
+      "subject": "chemistry",
+      "starhubId": "90d6a6c7-f33a-4628-80d4-5637b4840b30",
+      "year": 2006,
+      "examType": "jamb",
+      "reason": [
+        "incomplete_or_nonstandard_options"
+      ],
+      "question": {
+        "id": "90d6a6c7-f33a-4628-80d4-5637b4840b30",
+        "text": "Trioxonitrate(V) acid is not used for preparing hydrogen gas from metals because it",
+        "options": {
+          "A": "Renders the metal passive",
+          "B": "Is strongly oxidizing",
+          "C": "Is volatile"
+        },
+        "correctAnswer": "A",
+        "examType": "jamb",
+        "subject": "chemistry",
+        "year": 2006,
+        "educationLevel": "senior_secondary",
+        "classLevel": null,
+        "section": null,
+        "imageUrl": null,
+        "questionNumber": 5,
+        "country": "NG",
+        "category": "others",
+        "institution": null,
+        "state": null,
+        "provenance": {
+          "contentSource": "historical",
+          "licenseType": null,
+          "isLicensed": false,
+          "validationScore": null,
+          "generatorVersion": null,
+          "batchRequestId": null,
+          "reviewStatus": "approved",
+          "curriculumMapping": null,
+          "isGapFill": false
+        },
+        "exam": "jamb"
+      }
+    },
+    {
+      "subject": "economics",
+      "starhubId": "10e363b2-827d-4508-b3fd-1521684b255a",
+      "year": 2008,
+      "examType": "post_utme",
+      "reason": [
+        "incomplete_or_nonstandard_options"
+      ],
+      "question": {
+        "id": "10e363b2-827d-4508-b3fd-1521684b255a",
+        "text": "A recovery point on an indifference curve, the",
+        "options": {
+          "A": "Total utility is decreasing",
+          "B": "Level of utility is constant",
+          "C": "Consumer is satisfied"
+        },
+        "correctAnswer": "B",
+        "examType": "post_utme",
+        "subject": "economics",
+        "year": 2008,
+        "educationLevel": "senior_secondary",
+        "classLevel": null,
+        "section": null,
+        "imageUrl": null,
+        "questionNumber": 19,
+        "country": "NG",
+        "category": "others",
+        "institution": null,
+        "state": null,
+        "provenance": {
+          "contentSource": "historical",
+          "licenseType": null,
+          "isLicensed": false,
+          "validationScore": null,
+          "generatorVersion": null,
+          "batchRequestId": null,
+          "reviewStatus": "approved",
+          "curriculumMapping": null,
+          "isGapFill": false
+        },
+        "exam": "post_utme"
+      }
+    },
+    {
+      "subject": "economics",
+      "starhubId": "9f61534c-2db8-4859-b64a-8ace8201bf9c",
+      "year": 2010,
+      "examType": "post_utme",
+      "reason": [
+        "incomplete_or_nonstandard_options"
+      ],
+      "question": {
+        "id": "9f61534c-2db8-4859-b64a-8ace8201bf9c",
+        "text": "Unemployment involving a mismatch of the skills of unemployment workers and the skill required for available jobs is called:",
+        "options": {
+          "A": "frictional unemployment",
+          "B": "structural unemployment",
+          "C": "cynical unemployment"
+        },
+        "correctAnswer": "B",
+        "examType": "post_utme",
+        "subject": "economics",
+        "year": 2010,
+        "educationLevel": "senior_secondary",
+        "classLevel": null,
+        "section": null,
+        "imageUrl": null,
+        "questionNumber": 12,
+        "country": "NG",
+        "category": "others",
+        "institution": null,
+        "state": null,
+        "provenance": {
+          "contentSource": "historical",
+          "licenseType": null,
+          "isLicensed": false,
+          "validationScore": null,
+          "generatorVersion": null,
+          "batchRequestId": null,
+          "reviewStatus": "approved",
+          "curriculumMapping": null,
+          "isGapFill": false
+        },
+        "exam": "post_utme"
+      }
+    },
+    {
+      "subject": "literature-in-english",
+      "starhubId": "f07a866f-d2c7-46b9-ba66-a21df4d45fed",
+      "year": 2016,
+      "examType": "jamb",
+      "reason": [
+        "incomplete_or_nonstandard_options"
+      ],
+      "question": {
+        "id": "f07a866f-d2c7-46b9-ba66-a21df4d45fed",
+        "text": "George says there's no point to such political",
+        "options": {
+          "A": "Tricks",
+          "B": "Mumbo-jumbo",
+          "C": "Jazzduo urban ghettos"
+        },
+        "correctAnswer": "B",
+        "examType": "jamb",
+        "subject": "literature-in-english",
+        "year": 2016,
+        "educationLevel": "senior_secondary",
+        "classLevel": null,
+        "section": null,
+        "imageUrl": null,
+        "questionNumber": 29,
+        "country": "NG",
+        "category": "others",
+        "institution": null,
+        "state": null,
+        "provenance": {
+          "contentSource": "historical",
+          "licenseType": null,
+          "isLicensed": false,
+          "validationScore": null,
+          "generatorVersion": null,
+          "batchRequestId": null,
+          "reviewStatus": "approved",
+          "curriculumMapping": null,
+          "isGapFill": false
+        },
+        "hasPassage": false,
+        "exam": "jamb"
+      }
+    },
+    {
+      "subject": "literature-in-english",
+      "starhubId": "af5a41da-f7ca-4216-998f-264807f26f1d",
+      "year": 2018,
+      "examType": "jamb",
+      "reason": [
+        "incomplete_or_nonstandard_options"
+      ],
+      "question": {
+        "id": "af5a41da-f7ca-4216-998f-264807f26f1d",
+        "text": "Constance Neville, an orphan is the niece and ward of",
+        "options": {
+          "A": "Mr. Hastings",
+          "B": "Mr. Hardcastle",
+          "C": "Mrs. Hardcastle"
+        },
+        "correctAnswer": "C",
+        "examType": "jamb",
+        "subject": "literature-in-english",
+        "year": 2018,
+        "educationLevel": "senior_secondary",
+        "classLevel": null,
+        "section": "Questions 1 to 2 are based on an Oliver Goldsmith's \"She Stoops to Conquer\"",
+        "imageUrl": null,
+        "questionNumber": 1,
+        "country": "NG",
+        "category": "others",
+        "institution": null,
+        "state": null,
+        "provenance": {
+          "contentSource": "historical",
+          "licenseType": null,
+          "isLicensed": false,
+          "validationScore": null,
+          "generatorVersion": null,
+          "batchRequestId": null,
+          "reviewStatus": "approved",
+          "curriculumMapping": null,
+          "isGapFill": false
+        },
+        "hasPassage": false,
+        "exam": "jamb"
+      }
+    },
+    {
+      "subject": "literature-in-english",
+      "starhubId": "78a2b832-37a3-4297-bfef-882edf218119",
+      "year": 2019,
+      "examType": "jamb",
+      "reason": [
+        "incomplete_or_nonstandard_options"
+      ],
+      "question": {
+        "id": "78a2b832-37a3-4297-bfef-882edf218119",
+        "text": "Yaremi's enemies increased because of her refusal to select one of the three suitors at the",
+        "options": {
+          "A": "New naming ceremony",
+          "B": "Cap picking ceremony"
+        },
+        "correctAnswer": "B",
+        "examType": "jamb",
+        "subject": "literature-in-english",
+        "year": 2019,
+        "educationLevel": "senior_secondary",
+        "classLevel": null,
+        "section": "Question 12 is based on Bayo Adewale's Lonely Days",
+        "imageUrl": null,
+        "questionNumber": 12,
+        "country": "NG",
+        "category": "others",
+        "institution": null,
+        "state": null,
+        "provenance": {
+          "contentSource": "historical",
+          "licenseType": null,
+          "isLicensed": false,
+          "validationScore": null,
+          "generatorVersion": null,
+          "batchRequestId": null,
+          "reviewStatus": "approved",
+          "curriculumMapping": null,
+          "isGapFill": false
+        },
+        "hasPassage": false,
+        "exam": "jamb"
+      }
+    },
+    {
+      "subject": "literature-in-english",
+      "starhubId": "4343b6bc-796d-46ab-80ec-ff61a9f21cfd",
+      "year": 2019,
+      "examType": "jamb",
+      "reason": [
+        "incomplete_or_nonstandard_options"
+      ],
+      "question": {
+        "id": "4343b6bc-796d-46ab-80ec-ff61a9f21cfd",
+        "text": "Drama is the representation of a complete series of action by means of",
+        "options": {
+          "A": "Movement and gesture for the screen and audience",
+          "B": "Speech, movement, and gesture for the stage, screen and radio",
+          "C": "Speech, gesture, and movement for the screen and radio"
+        },
+        "correctAnswer": "B",
+        "examType": "jamb",
+        "subject": "literature-in-english",
+        "year": 2019,
+        "educationLevel": "senior_secondary",
+        "classLevel": null,
+        "section": null,
+        "imageUrl": null,
+        "questionNumber": 35,
+        "country": "NG",
+        "category": "others",
+        "institution": null,
+        "state": null,
+        "provenance": {
+          "contentSource": "historical",
+          "licenseType": null,
+          "isLicensed": false,
+          "validationScore": null,
+          "generatorVersion": null,
+          "batchRequestId": null,
+          "reviewStatus": "approved",
+          "curriculumMapping": null,
+          "isGapFill": false
+        },
+        "hasPassage": false,
+        "exam": "jamb"
+      }
+    },
+    {
+      "subject": "mathematics",
+      "starhubId": "8a8e8f99-99f5-42be-95c4-88a313703986",
+      "year": 2007,
+      "examType": "post_utme",
+      "reason": [
+        "incomplete_or_nonstandard_options"
+      ],
+      "question": {
+        "id": "8a8e8f99-99f5-42be-95c4-88a313703986",
+        "text": "The volume of a certain sphere is numerically equal to twice its surface area. The diameter of the sphere is:",
+        "options": {
+          "A": "6",
+          "B": "9",
+          "C": "12"
+        },
+        "correctAnswer": "C",
+        "examType": "post_utme",
+        "subject": "mathematics",
+        "year": 2007,
+        "educationLevel": "senior_secondary",
+        "classLevel": null,
+        "section": null,
+        "imageUrl": null,
+        "questionNumber": 4,
+        "country": "NG",
+        "category": "others",
+        "institution": null,
+        "state": null,
+        "provenance": {
+          "contentSource": "historical",
+          "licenseType": null,
+          "isLicensed": false,
+          "validationScore": null,
+          "generatorVersion": null,
+          "batchRequestId": null,
+          "reviewStatus": "approved",
+          "curriculumMapping": null,
+          "isGapFill": false
+        },
+        "exam": "post_utme"
+      }
+    },
+    {
+      "subject": "mathematics",
+      "starhubId": "591cba03-3cea-499e-a6cd-7a1426f30fc3",
+      "year": 2014,
+      "examType": "jamb",
+      "reason": [
+        "incomplete_or_nonstandard_options",
+        "invalid_answer_key"
+      ],
+      "question": {
+        "id": "591cba03-3cea-499e-a6cd-7a1426f30fc3",
+        "text": "Calculate the mid point of the line segment y - 4x + 3 = 0, which lies between the x-axis and y-axis.",
+        "options": [],
+        "correctAnswer": "A",
+        "examType": "jamb",
+        "subject": "mathematics",
+        "year": 2014,
+        "educationLevel": "senior_secondary",
+        "classLevel": null,
+        "section": null,
+        "imageUrl": "https://res.cloudinary.com/aloc-ng/image/upload/v1725206600/ALOC-Questions/Mathematics/2014/Screenshot_2024-09-01_at_5.03.09_PM_qxstzm.png",
+        "questionNumber": 28,
+        "country": "NG",
+        "category": "others",
+        "institution": null,
+        "state": null,
+        "provenance": {
+          "contentSource": "historical",
+          "licenseType": null,
+          "isLicensed": false,
+          "validationScore": null,
+          "generatorVersion": null,
+          "batchRequestId": null,
+          "reviewStatus": "approved",
+          "curriculumMapping": null,
+          "isGapFill": false
+        },
+        "exam": "jamb"
+      }
+    },
+    {
+      "subject": "mathematics",
+      "starhubId": "0f986012-77f9-4b18-addc-abacdfca4a5d",
+      "year": 2019,
+      "examType": "jamb",
+      "reason": [
+        "incomplete_or_nonstandard_options"
+      ],
+      "question": {
+        "id": "0f986012-77f9-4b18-addc-abacdfca4a5d",
+        "text": "Make q the subject of the formula in the equation mn/a<sup>2</sup>− pq/b<sup>2</sup> = 1",
+        "options": {
+          "A": "q=(b<sup>2</sup> (mn-a<sup>2</sup>))/(a<sup>2</sup> p)",
+          "B": "q=(m<sup>2</sup> n-a<sup>2</sup>)/p<sup>2</sup>",
+          "C": "q=(mn-2b<sup>2</sup>)/a<sup>2</sup>"
+        },
+        "correctAnswer": "A",
+        "examType": "jamb",
+        "subject": "mathematics",
+        "year": 2019,
+        "educationLevel": "senior_secondary",
+        "classLevel": null,
+        "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mi>m</mi>\n      <mi>n</mi>\n    </mrow>\n    <msup>\n      <mi>a</mi>\n      <mn>2</mn>\n    </msup>\n  </mfrac>\n  <mo>&#x2212;<!-- − --></mo>\n  <mfrac>\n    <mrow>\n      <mi>p</mi>\n      <mi>q</mi>\n    </mrow>\n    <msup>\n      <mi>b</mi>\n      <mn>2</mn>\n    </msup>\n  </mfrac>\n  <mo>=</mo>\n  <mn>1</mn>\n</math>",
+        "imageUrl": null,
+        "questionNumber": 1,
+        "country": "NG",
+        "category": "others",
+        "institution": null,
+        "state": null,
+        "provenance": {
+          "contentSource": "historical",
+          "licenseType": null,
+          "isLicensed": false,
+          "validationScore": null,
+          "generatorVersion": null,
+          "batchRequestId": null,
+          "reviewStatus": "approved",
+          "curriculumMapping": null,
+          "isGapFill": false
+        },
+        "exam": "jamb"
+      }
+    },
+    {
+      "subject": "physics",
+      "starhubId": "397bd238-9b07-40ec-8093-96389c122cd4",
+      "year": 2007,
+      "examType": "jamb",
+      "reason": [
+        "incomplete_or_nonstandard_options"
+      ],
+      "question": {
+        "id": "397bd238-9b07-40ec-8093-96389c122cd4",
+        "text": "In the diagram above, a rod 50 cm long of uniform cross-section is suspended horizontally on a fulcrum, F, by the action of two forces. What is the weight of the rod?",
+        "options": {
+          "B": "40N",
+          "C": "80N",
+          "D": "120N"
+        },
+        "correctAnswer": "B",
+        "examType": "jamb",
+        "subject": "physics",
+        "year": 2007,
+        "educationLevel": "senior_secondary",
+        "classLevel": null,
+        "section": "200N",
+        "imageUrl": "https://res.cloudinary.com/aloc-ng/image/upload/v1774431459/ALOC-Questions/Physics/2007/PHYSICS_2007_Q_27_sooxrd.png",
+        "questionNumber": 27,
+        "country": "NG",
+        "category": "others",
+        "institution": null,
+        "state": null,
+        "provenance": {
+          "contentSource": "historical",
+          "licenseType": null,
+          "isLicensed": false,
+          "validationScore": null,
+          "generatorVersion": null,
+          "batchRequestId": null,
+          "reviewStatus": "approved",
+          "curriculumMapping": null,
+          "isGapFill": false
+        },
+        "metadata": {
+          "topic": "mechanics",
+          "subtopic": "equilibrium-of-forces-moments",
+          "difficultyScore": 3,
+          "estimatedTime": 120,
+          "tags": [
+            "physics",
+            "mechanics",
+            "equilibrium-of-forces-moments",
+            "elasticity-hookes-law"
+          ],
+          "learningObjectives": [
+            "determine the work done in spring and elastic strings"
+          ],
+          "curriculumAlignment": "JAMB-SS3-PHYSICS-MECHANICS",
+          "classificationConfidence": 0.9,
+          "needsReview": false
+        },
+        "exam": "jamb"
+      }
+    },
+    {
+      "subject": "economics",
+      "starhubId": "1974afb6-8a85-444c-b8e1-47eae52685b2",
+      "year": 2001,
+      "examType": "waec",
+      "reason": [
+        "duplicate_of_existing_weekly_question"
+      ],
+      "question": {
+        "id": "1974afb6-8a85-444c-b8e1-47eae52685b2",
+        "text": "The reward for entrepreneurship is",
+        "options": {
+          "A": "rent",
+          "B": "wages",
+          "C": "Interest",
+          "D": "profit"
+        },
+        "correctAnswer": "D",
+        "examType": "waec",
+        "subject": "economics",
+        "year": 2001,
+        "educationLevel": "senior_secondary",
+        "classLevel": null,
+        "section": null,
+        "imageUrl": null,
+        "questionNumber": 5,
+        "country": "NG",
+        "category": "others",
+        "institution": null,
+        "state": null,
+        "provenance": {
+          "contentSource": "historical",
+          "licenseType": null,
+          "isLicensed": false,
+          "validationScore": null,
+          "generatorVersion": null,
+          "batchRequestId": null,
+          "reviewStatus": "approved",
+          "curriculumMapping": null,
+          "isGapFill": false
+        },
+        "metadata": {
+          "topic": "microeconomics",
+          "subtopic": "wage-interest-profit-theories",
+          "difficultyScore": 1,
+          "estimatedTime": 10,
+          "tags": [
+            "economics",
+            "microeconomics",
+            "wage-interest-profit-theories"
+          ],
+          "learningObjectives": [
+            "understanding of the basis for rational economic decisions"
+          ],
+          "curriculumAlignment": "WAEC-SS3-ECONOMICS-MICROECONOMICS",
+          "classificationConfidence": 0.9,
+          "needsReview": false
+        },
+        "exam": "waec"
+      }
+    },
+    {
+      "subject": "economics",
+      "starhubId": "24317955-8fcf-42b1-b5c2-974cf470459d",
+      "year": 2003,
+      "examType": "waec",
+      "reason": [
+        "duplicate_of_existing_weekly_question"
+      ],
+      "question": {
+        "id": "24317955-8fcf-42b1-b5c2-974cf470459d",
+        "text": "The reward for labour is",
+        "options": {
+          "A": "wages",
+          "B": "profit",
+          "C": "rend",
+          "D": "dividends"
+        },
+        "correctAnswer": "A",
+        "examType": "waec",
+        "subject": "economics",
+        "year": 2003,
+        "educationLevel": "senior_secondary",
+        "classLevel": null,
+        "section": null,
+        "imageUrl": null,
+        "questionNumber": 5,
+        "country": "NG",
+        "category": "others",
+        "institution": null,
+        "state": null,
+        "provenance": {
+          "contentSource": "historical",
+          "licenseType": null,
+          "isLicensed": false,
+          "validationScore": null,
+          "generatorVersion": null,
+          "batchRequestId": null,
+          "reviewStatus": "approved",
+          "curriculumMapping": null,
+          "isGapFill": false
+        },
+        "metadata": {
+          "topic": "microeconomics",
+          "subtopic": "wage-interest-profit-theories",
+          "difficultyScore": 1,
+          "estimatedTime": 10,
+          "tags": [
+            "economics",
+            "microeconomics",
+            "wage-interest-profit-theories"
+          ],
+          "learningObjectives": [
+            "understanding of the basis for rational economic decisions"
+          ],
+          "curriculumAlignment": "WAEC-SS3-ECONOMICS-MICROECONOMICS",
+          "classificationConfidence": 0.9,
+          "needsReview": false
+        },
+        "exam": "waec"
+      }
+    }
+  ]
+}
