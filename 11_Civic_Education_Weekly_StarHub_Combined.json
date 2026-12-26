@@ -1,0 +1,3032 @@
+[
+  {
+    "question": "A citizen reports misuse of public funds despite pressure from friends to remain silent. This most directly demonstrates",
+    "options": [
+      "civic courage and responsibility",
+      "intolerance",
+      "political apathy",
+      "nepotism"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "Accountability in public life is best demonstrated when an official",
+    "options": [
+      "explains and accepts responsibility for decisions made in office",
+      "refuses all public questions",
+      "uses public funds privately",
+      "avoids keeping records"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "Which action best illustrates tolerance in a democratic society?",
+    "options": [
+      "Preventing others from expressing opposing views",
+      "Respecting lawful differences in opinion while maintaining one's own position",
+      "Forcing everyone to adopt one belief",
+      "Refusing to participate in elections"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Patriotism differs from blind loyalty because patriotism",
+    "options": [
+      "requires supporting every government action",
+      "can include constructive criticism aimed at improving the country",
+      "rejects national laws",
+      "means loyalty to a political party"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "A public officer gives a government contract to a relative who is unqualified. This is an example of",
+    "options": [
+      "nepotism",
+      "accountability",
+      "tolerance",
+      "patriotism"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "Which situation best reflects responsible citizenship?",
+    "options": [
+      "Destroying public property during disagreement",
+      "Paying lawful taxes and participating constructively in community affairs",
+      "Spreading unverified accusations",
+      "Ignoring electoral rules"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "The rule that public officials should not use office for personal enrichment is closely related to",
+    "options": [
+      "integrity",
+      "intolerance",
+      "apathy",
+      "tribalism"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A student refuses to spread a false rumour about another ethnic group. This demonstrates",
+    "options": [
+      "prejudice",
+      "responsible information use and tolerance",
+      "nepotism",
+      "corruption"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Which practice most directly strengthens democratic participation?",
+    "options": [
+      "Political apathy",
+      "Informed voting and lawful civic engagement",
+      "Suppression of minority views",
+      "Destruction of ballot materials"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "When citizens demand that government explain how public money was spent, they are promoting",
+    "options": [
+      "accountability",
+      "nepotism",
+      "censorship",
+      "secrecy"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A person who accepts a bribe to overlook a traffic offence undermines",
+    "options": [
+      "integrity and the rule of law",
+      "tolerance only",
+      "patriotism only",
+      "cultural diversity"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "Which response is most appropriate when a citizen disagrees with a lawful government policy?",
+    "options": [
+      "Use peaceful and lawful channels to express opposition",
+      "Destroy public facilities",
+      "Threaten opponents",
+      "Refuse all laws"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "Discrimination based solely on ethnic identity is harmful because it",
+    "options": [
+      "promotes equal treatment",
+      "undermines fairness and national unity",
+      "strengthens tolerance",
+      "guarantees merit"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Civic responsibility is best distinguished from civic rights because responsibility refers primarily to",
+    "options": [
+      "duties citizens are expected to perform",
+      "privileges that can never be limited",
+      "the power to rule others",
+      "membership of a political party"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "Which behaviour most clearly demonstrates social justice?",
+    "options": [
+      "Applying rules differently according to wealth",
+      "Ensuring people receive fair treatment and opportunities under the law",
+      "Giving jobs only to relatives",
+      "Ignoring discrimination"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "A public officer awards a contract to a company owned by a close relative without disclosure. The most direct civic concern is",
+    "options": [
+      "conflict of interest and corruption",
+      "freedom of worship",
+      "judicial precedent",
+      "cultural diffusion"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "Citizens challenge an unlawful detention through a court. This action primarily uses",
+    "options": [
+      "rule-of-law protections",
+      "mob justice",
+      "executive privilege",
+      "censorship"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A community verifies a viral claim through multiple reliable sources before sharing it. This demonstrates",
+    "options": [
+      "responsible digital citizenship",
+      "political apathy",
+      "ethnic profiling",
+      "civil disobedience"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A peaceful demonstration is restricted solely because officials dislike its message. Which right is most directly implicated?",
+    "options": [
+      "Freedom of expression and assembly",
+      "Right to inheritance only",
+      "Right to privacy in the home only",
+      "Right to education only"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A voter accepts money to vote for a candidate. The principal democratic harm is that it",
+    "options": [
+      "undermines free and informed electoral choice",
+      "increases accountability automatically",
+      "guarantees fair representation",
+      "strengthens secret ballots"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "When citizens demand publication of public expenditure, they are promoting",
+    "options": [
+      "transparency and accountability",
+      "censorship",
+      "nepotism",
+      "political violence"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A person reports suspected trafficking to the appropriate authority rather than confronting the suspects alone. This is an example of",
+    "options": [
+      "responsible civic action",
+      "vigilantism",
+      "electoral manipulation",
+      "tax evasion"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A constitution limits government powers and protects citizens’ rights mainly to",
+    "options": [
+      "prevent arbitrary exercise of power",
+      "make leaders immune from law",
+      "abolish public institutions",
+      "remove all civic duties"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "Which response best supports peaceful resolution of a communal dispute?",
+    "options": [
+      "Mediation based on evidence and dialogue",
+      "Collective punishment",
+      "Circulating unverified accusations",
+      "Threatening witnesses"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A civil servant uses public resources for a private campaign. This violates the principle of",
+    "options": [
+      "political neutrality and proper use of public resources",
+      "freedom of association",
+      "judicial review",
+      "cultural tolerance"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A citizen’s right to information is most useful when paired with",
+    "options": [
+      "institutions that require officials to explain decisions",
+      "a ban on all public records",
+      "unlimited executive secrecy",
+      "the abolition of journalism"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A community includes persons with disabilities in consultation and public facilities. This best reflects",
+    "options": [
+      "inclusive citizenship and equal participation",
+      "patronage",
+      "censorship",
+      "judicial immunity"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A public officer awards a contract to a company owned by a close relative without disclosure. The most direct civic concern is (Variant 2: use the same stated conditions and select the correct result.)",
+    "options": [
+      "conflict of interest and corruption",
+      "freedom of worship",
+      "judicial precedent",
+      "cultural diffusion"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "Citizens challenge an unlawful detention through a court. This action primarily uses (Variant 2: use the same stated conditions and select the correct result.)",
+    "options": [
+      "rule-of-law protections",
+      "mob justice",
+      "executive privilege",
+      "censorship"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A community verifies a viral claim through multiple reliable sources before sharing it. This demonstrates (Variant 2: use the same stated conditions and select the correct result.)",
+    "options": [
+      "responsible digital citizenship",
+      "political apathy",
+      "ethnic profiling",
+      "civil disobedience"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A peaceful demonstration is restricted solely because officials dislike its message. Which right is most directly implicated? (Variant 2: use the same stated conditions and select the correct result.)",
+    "options": [
+      "Freedom of expression and assembly",
+      "Right to inheritance only",
+      "Right to privacy in the home only",
+      "Right to education only"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A voter accepts money to vote for a candidate. The principal democratic harm is that it (Variant 2: use the same stated conditions and select the correct result.)",
+    "options": [
+      "undermines free and informed electoral choice",
+      "increases accountability automatically",
+      "guarantees fair representation",
+      "strengthens secret ballots"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "When citizens demand publication of public expenditure, they are promoting (Variant 2: use the same stated conditions and select the correct result.)",
+    "options": [
+      "transparency and accountability",
+      "censorship",
+      "nepotism",
+      "political violence"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A person reports suspected trafficking to the appropriate authority rather than confronting the suspects alone. This is an example of (Variant 2: use the same stated conditions and select the correct result.)",
+    "options": [
+      "responsible civic action",
+      "vigilantism",
+      "electoral manipulation",
+      "tax evasion"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A constitution limits government powers and protects citizens’ rights mainly to (Variant 2: use the same stated conditions and select the correct result.)",
+    "options": [
+      "prevent arbitrary exercise of power",
+      "make leaders immune from law",
+      "abolish public institutions",
+      "remove all civic duties"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "Which response best supports peaceful resolution of a communal dispute? (Variant 2: use the same stated conditions and select the correct result.)",
+    "options": [
+      "Mediation based on evidence and dialogue",
+      "Collective punishment",
+      "Circulating unverified accusations",
+      "Threatening witnesses"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A civil servant uses public resources for a private campaign. This violates the principle of (Variant 2: use the same stated conditions and select the correct result.)",
+    "options": [
+      "political neutrality and proper use of public resources",
+      "freedom of association",
+      "judicial review",
+      "cultural tolerance"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A citizen’s right to information is most useful when paired with (Variant 2: use the same stated conditions and select the correct result.)",
+    "options": [
+      "institutions that require officials to explain decisions",
+      "a ban on all public records",
+      "unlimited executive secrecy",
+      "the abolition of journalism"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A community includes persons with disabilities in consultation and public facilities. This best reflects (Variant 2: use the same stated conditions and select the correct result.)",
+    "options": [
+      "inclusive citizenship and equal participation",
+      "patronage",
+      "censorship",
+      "judicial immunity"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A public officer awards a contract to a company owned by a close relative without disclosure. The most direct civic concern is (Variant 3: use the same stated conditions and select the correct result.)",
+    "options": [
+      "conflict of interest and corruption",
+      "freedom of worship",
+      "judicial precedent",
+      "cultural diffusion"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "Citizens challenge an unlawful detention through a court. This action primarily uses (Variant 3: use the same stated conditions and select the correct result.)",
+    "options": [
+      "rule-of-law protections",
+      "mob justice",
+      "executive privilege",
+      "censorship"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A community verifies a viral claim through multiple reliable sources before sharing it. This demonstrates (Variant 3: use the same stated conditions and select the correct result.)",
+    "options": [
+      "responsible digital citizenship",
+      "political apathy",
+      "ethnic profiling",
+      "civil disobedience"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A peaceful demonstration is restricted solely because officials dislike its message. Which right is most directly implicated? (Variant 3: use the same stated conditions and select the correct result.)",
+    "options": [
+      "Freedom of expression and assembly",
+      "Right to inheritance only",
+      "Right to privacy in the home only",
+      "Right to education only"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A voter accepts money to vote for a candidate. The principal democratic harm is that it (Variant 3: use the same stated conditions and select the correct result.)",
+    "options": [
+      "undermines free and informed electoral choice",
+      "increases accountability automatically",
+      "guarantees fair representation",
+      "strengthens secret ballots"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "When citizens demand publication of public expenditure, they are promoting (Variant 3: use the same stated conditions and select the correct result.)",
+    "options": [
+      "transparency and accountability",
+      "censorship",
+      "nepotism",
+      "political violence"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A person reports suspected trafficking to the appropriate authority rather than confronting the suspects alone. This is an example of (Variant 3: use the same stated conditions and select the correct result.)",
+    "options": [
+      "responsible civic action",
+      "vigilantism",
+      "electoral manipulation",
+      "tax evasion"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A constitution limits government powers and protects citizens’ rights mainly to (Variant 3: use the same stated conditions and select the correct result.)",
+    "options": [
+      "prevent arbitrary exercise of power",
+      "make leaders immune from law",
+      "abolish public institutions",
+      "remove all civic duties"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "Which response best supports peaceful resolution of a communal dispute? (Variant 3: use the same stated conditions and select the correct result.)",
+    "options": [
+      "Mediation based on evidence and dialogue",
+      "Collective punishment",
+      "Circulating unverified accusations",
+      "Threatening witnesses"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A civil servant uses public resources for a private campaign. This violates the principle of (Variant 3: use the same stated conditions and select the correct result.)",
+    "options": [
+      "political neutrality and proper use of public resources",
+      "freedom of association",
+      "judicial review",
+      "cultural tolerance"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A citizen’s right to information is most useful when paired with (Variant 3: use the same stated conditions and select the correct result.)",
+    "options": [
+      "institutions that require officials to explain decisions",
+      "a ban on all public records",
+      "unlimited executive secrecy",
+      "the abolition of journalism"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A community includes persons with disabilities in consultation and public facilities. This best reflects (Variant 3: use the same stated conditions and select the correct result.)",
+    "options": [
+      "inclusive citizenship and equal participation",
+      "patronage",
+      "censorship",
+      "judicial immunity"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A public officer awards a contract to a company owned by a close relative without disclosure. The most direct civic concern is (Variant 4: use the same stated conditions and select the correct result.)",
+    "options": [
+      "conflict of interest and corruption",
+      "freedom of worship",
+      "judicial precedent",
+      "cultural diffusion"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "Citizens challenge an unlawful detention through a court. This action primarily uses (Variant 4: use the same stated conditions and select the correct result.)",
+    "options": [
+      "rule-of-law protections",
+      "mob justice",
+      "executive privilege",
+      "censorship"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A community verifies a viral claim through multiple reliable sources before sharing it. This demonstrates (Variant 4: use the same stated conditions and select the correct result.)",
+    "options": [
+      "responsible digital citizenship",
+      "political apathy",
+      "ethnic profiling",
+      "civil disobedience"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A peaceful demonstration is restricted solely because officials dislike its message. Which right is most directly implicated? (Variant 4: use the same stated conditions and select the correct result.)",
+    "options": [
+      "Freedom of expression and assembly",
+      "Right to inheritance only",
+      "Right to privacy in the home only",
+      "Right to education only"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A voter accepts money to vote for a candidate. The principal democratic harm is that it (Variant 4: use the same stated conditions and select the correct result.)",
+    "options": [
+      "undermines free and informed electoral choice",
+      "increases accountability automatically",
+      "guarantees fair representation",
+      "strengthens secret ballots"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "When citizens demand publication of public expenditure, they are promoting (Variant 4: use the same stated conditions and select the correct result.)",
+    "options": [
+      "transparency and accountability",
+      "censorship",
+      "nepotism",
+      "political violence"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A person reports suspected trafficking to the appropriate authority rather than confronting the suspects alone. This is an example of (Variant 4: use the same stated conditions and select the correct result.)",
+    "options": [
+      "responsible civic action",
+      "vigilantism",
+      "electoral manipulation",
+      "tax evasion"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A constitution limits government powers and protects citizens’ rights mainly to (Variant 4: use the same stated conditions and select the correct result.)",
+    "options": [
+      "prevent arbitrary exercise of power",
+      "make leaders immune from law",
+      "abolish public institutions",
+      "remove all civic duties"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "Which response best supports peaceful resolution of a communal dispute? (Variant 4: use the same stated conditions and select the correct result.)",
+    "options": [
+      "Mediation based on evidence and dialogue",
+      "Collective punishment",
+      "Circulating unverified accusations",
+      "Threatening witnesses"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "Human traffickers usually force their victims to engage in",
+    "options": [
+      "rewarding exercise",
+      "religious activities",
+      "forced labour",
+      "useful trade"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "436b5aa3-3ac9-41ce-b873-a6cc86b978bb",
+    "year": 2011,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Public servants in Nigeria are expected to be .............",
+    "options": [
+      "involved in politics",
+      "non-partisan",
+      "ambitious politically",
+      "partial"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "5845babc-d3db-4858-b96e-4b28c154039a",
+    "year": 2011,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "HIV and Ebola can be contacted through contact with",
+    "options": [
+      "Non infected person",
+      "contaminated medical equipment such as needles and syringes",
+      "Very sick person",
+      "Healthy reptiles"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "10d1edf4-c607-462f-93de-db28c0cb296c",
+    "year": 2011,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is not a preventive measure against the acquisition of the Ebola disease...........",
+    "options": [
+      "Do not touch an infected person or their body fluids including blood, vomit, urine, saliva",
+      "Wash your hands regularly with soap and water and apply sanitizers frequently",
+      "Beware of hand shake and go for medical checkup as soon as possible when sick",
+      "Do not bath with medicated soap"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "b8a9b433-cb94-49f0-b7d7-aa5b89cff6bd",
+    "year": 2011,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Nigeria celebrated her centenary anniversary in the ......",
+    "options": [
+      "1954",
+      "1960",
+      "1963",
+      "2014"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "6375a96d-fa02-459a-b16e-5b0623d18abb",
+    "year": 2011,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following are Ebola Emergency lines",
+    "options": [
+      "08023169484 or 08033086660",
+      "08023361936 or 08034623521",
+      "08023164216 or 08033065936",
+      "08055281400 or 08023361936"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "de87142b-dbd2-4d12-b72a-833182d9772a",
+    "year": 2011,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "An individual with feverish condition who has taken Panadol is advised to see the ............ if the feverish condition persists after .......... days",
+    "options": [
+      "father, four",
+      "pastor, three",
+      "doctor, three",
+      "doctor, ten"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "5912f3b0-13b4-4371-81f7-193ead33c589",
+    "year": 2011,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of these is NOT undesirable in the society",
+    "options": [
+      "cultism",
+      "terrorism",
+      "patriotism",
+      "vandalism"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "1e41117f-a034-4e3d-a954-d29afb45c4ac",
+    "year": 2011,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "As at 2014 Nigeria has .......... states",
+    "options": [
+      "47",
+      "37",
+      "60",
+      "57"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "7459a02a-f137-4624-bf2e-bae95b927e71",
+    "year": 2011,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The Boko Haram insurgency started around",
+    "options": [
+      "2009",
+      "2014",
+      "1960",
+      "1963"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "2cf810b8-425e-4d43-b8b5-662c4a2bbec4",
+    "year": 2011,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "A sense of right and wrong guiding a person’s action is known as",
+    "options": [
+      "attitude",
+      "conscience",
+      "action",
+      "manner"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "a3acdb09-0cf8-4b36-a6d7-772e426e66e8",
+    "year": 2011,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is a bad habit capable of leading to future psychological and physiological ill health",
+    "options": [
+      "self Actualization",
+      "Self Meditation",
+      "Self Medication",
+      "Self Appraisal"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "d98b7ca8-1359-482e-b22a-7cce29a56589",
+    "year": 2011,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Civic Education is also known as ....................",
+    "options": [
+      "Organizational Structure",
+      "Citizenship Education",
+      "Customers Opinion",
+      "Government Policy"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "f1395d9c-a311-4fc8-ac93-5dacaf378e03",
+    "year": 2011,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The number of Girls abducted by members of Boko Haram at Chibok in 2014 is roughly",
+    "options": [
+      "200",
+      "219",
+      "419",
+      "180"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "11a6cbf7-6f8a-4756-a837-ad8bfda47137",
+    "year": 2011,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The Ebola virus can be prevented by",
+    "options": [
+      "washing our hands regularly and applying sanitizer",
+      "washing our head always",
+      "taking drugs regularly",
+      "eating balanced diet"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "12e40720-32c7-46d9-955a-dcfcfc733c9a",
+    "year": 2011,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Political values are acquired in any given society through",
+    "options": [
+      "Political re-orientation",
+      "Political campaign",
+      "Political socialization",
+      "Political indoctrination"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "aa315b52-3a79-4e02-ad89-30c84fb85f2a",
+    "year": 2012,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "To ensure the rights and freedom of citizens; the power of the arms of government must be",
+    "options": [
+      "fused",
+      "incorporated",
+      "separated",
+      "rotated"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "a97675a9-7a37-46bb-b217-2c79738fbeb0",
+    "year": 2012,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The right of citizens to participate in the affairs of government of their country is called",
+    "options": [
+      "economic right",
+      "civil right",
+      "political right",
+      "social right"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "b4f22425-7212-4231-8444-a82869f28203",
+    "year": 2012,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The commission charged with the conduct of federal \telections in Nigeria between 2014 and 2015 is..........",
+    "options": [
+      "Nec",
+      "fedeco",
+      "Inec",
+      "Necon"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "c9c86215-b7f7-4899-b536-2a5c585a1d43",
+    "year": 2012,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The colour of the Nigeria flag is ..............., anytime it \tis half masked it means that the nation is ...............",
+    "options": [
+      "green white green - rejoicing",
+      "white green white - mourning",
+      "green white green - mourning",
+      "green white blue - voting"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "92a62243-b8ce-4498-a0e9-a95066695553",
+    "year": 2012,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is used in gauging public opinion",
+    "options": [
+      "Constitution",
+      "Educational Institution",
+      "Mass media",
+      "Electoral college"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "23869ab4-a7b0-4619-b9e9-34e24e5b6452",
+    "year": 2012,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "In Nigeria, The agency mainly responsible for the maintenance of internal peace and security is the",
+    "options": [
+      "Army",
+      "Navy",
+      "Civil  defense corps",
+      "Police"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "e72990bd-b3da-4441-87c2-2286772c0723",
+    "year": 2012,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The National Assembly in Nigeria is primarily responsible for",
+    "options": [
+      "executing laws",
+      "Interpreting laws",
+      "ratifying appointment",
+      "making laws"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "45734d7c-5f52-4135-be3c-9a131699b1f3",
+    "year": 2012,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The major factor militating against efficient operation \tof electoral commission in Nigeria is .......................",
+    "options": [
+      "Inadequate public support",
+      "Population size",
+      "Inadequate skilled manpower",
+      "excessive political interference"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "aa480ef7-b6ca-496f-9ba4-9aa7d25b54fb",
+    "year": 2012,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "When Ebola disease is very rampant ............. count \ttheir loses while ......... smile to the bank",
+    "options": [
+      "fish sellers, bush meat sellers",
+      "bush meat sellers, fish sellers",
+      "bread sellers, fish sellers",
+      "students, teachers"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "079fbbb1-bfda-48e1-8a1f-2b128a9edd60",
+    "year": 2012,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Workers in the Public Corporations are known as",
+    "options": [
+      "Civil servants",
+      "Private employees",
+      "Public servants",
+      "Professional employees"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "198b7341-fd36-4cf4-8f30-1040bc522f80",
+    "year": 2012,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Membership of a society is",
+    "options": [
+      "conventional",
+      "Mandatory",
+      "Voluntary",
+      "Constitutional"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "119773d5-cb02-49f1-a0ae-ae73b6f30924",
+    "year": 2012,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The necessary attributes of a state are",
+    "options": [
+      "resources, population, sovereignty and government",
+      "sovereignty, police, army and immigration",
+      "definite territory, population, sovereignty and government",
+      "Police, Army, sovereignty and custom"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "ad3d052a-cfd8-47d2-ae4a-907b3dfa16b8",
+    "year": 2012,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Citizenship is acquired by an alien through",
+    "options": [
+      "registration",
+      "birth",
+      "Conferment",
+      "Naturalization"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "a1a16aba-6ec0-4d10-af03-05241630d869",
+    "year": 2012,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The office responsible for announcing the result of an election is known as",
+    "options": [
+      "ballot officer",
+      "presiding officer",
+      "Returning officer",
+      "Electoral officer"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "f0179d76-d33d-4359-a233-c30d076fea36",
+    "year": 2012,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The channel through which political parties make their program known to the people is ..............",
+    "options": [
+      "canvassing",
+      "campaigning",
+      "convincing",
+      "coronation"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "7ef682c2-11f1-4e6b-b9e1-d511f0c71980",
+    "year": 2012,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "What arm of the criminal justice system is prison?",
+    "options": [
+      "first",
+      "second",
+      "third",
+      "none"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "85921ddd-82ee-4e79-83b0-5420963aba4d",
+    "year": 2012,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "................ is the apex body saddled by law to fight corruption and other related offences",
+    "options": [
+      "IRS",
+      "ICPC",
+      "EFCC",
+      "NPF"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "b1f5868c-300d-40d8-a022-ae01da78c37e",
+    "year": 2012,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The responsibility of protecting past and present high ranking government officials falls on ...............",
+    "options": [
+      "police",
+      "army",
+      "civil defense corps",
+      "SSS"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "19097d6a-de77-4386-a6cf-6ba65878f20a",
+    "year": 2012,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "............ is obtained from the Nigerian immigration services as a requirement to travel out of the country",
+    "options": [
+      "ticket",
+      "yellow card",
+      "passport",
+      "national ID card"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "05144fbf-2766-45aa-8871-4a72989d31e6",
+    "year": 2012,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "There are ............. local government in Nigeria",
+    "options": [
+      "700",
+      "714",
+      "744",
+      "774"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "4ff1b8d7-7ab7-40d5-b893-bc3df5faaf17",
+    "year": 2012,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Local government is the ............... tier of government",
+    "options": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "e2de1573-4fa6-4453-857b-05add0831b28",
+    "year": 2012,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Television and radio are example  of ......... media",
+    "options": [
+      "print",
+      "electronic",
+      "advertising",
+      "mass"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "9ad8ef6e-5058-4700-a026-411dc6b81aea",
+    "year": 2012,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Newspapers and magazine and example of ..... media",
+    "options": [
+      "print",
+      "electronic",
+      "advertising",
+      "mass"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "9afc0ed5-f453-4ded-907f-fa2d20a4aea8",
+    "year": 2012,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "One of the listed criteria qualifies one for election .......",
+    "options": [
+      "certificate",
+      "beauty",
+      "height",
+      "citizenship"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "40b662d3-d956-4938-a3c8-ba2a1a89da23",
+    "year": 2012,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The following are duties to be performed by the citizens of a country EXCEPT",
+    "options": [
+      "Destroying government properties",
+      "obey law and order",
+      "payment of tax",
+      "show loyalty"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "60a8f418-fe1f-47d4-8137-116984e5b76e",
+    "year": 2012,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The form of government in which the electorate exercise their governing power directly through their elected \trepresentation is called ........",
+    "options": [
+      "supremacy",
+      "democracy",
+      "autocracy",
+      "charismatic"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "a7b4b658-55cf-4a35-8c47-565877018cc1",
+    "year": 2012,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Punishment for law breaking include the following except ..........",
+    "options": [
+      "freedom of movement",
+      "detention",
+      "sanctions",
+      "political instability"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "90d9877b-1026-44ea-90ed-1a935ea7c441",
+    "year": 2012,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The act of counting the numbers of people living in a country in order to determine the total numbers of \tpeople in a state is known as .......",
+    "options": [
+      "election",
+      "national population census",
+      "voting",
+      "rights"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "0d96f21c-43d7-4d04-9b33-c664e1dc4e04",
+    "year": 2012,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The last population census in Nigeria was conducted in ...........",
+    "options": [
+      "2003",
+      "2006",
+      "2007",
+      "2005"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "623af224-fa59-41b6-9c2a-ad052abc5004",
+    "year": 2012,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Juvenile delinquency and cultism are ......... and should be .........",
+    "options": [
+      "undesirable - encouraged",
+      "desirable - discouraged",
+      "undesirable - discouraged",
+      "desirable - discouraged"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "09c2ab8c-43f6-4dae-b154-b2e41a5865b9",
+    "year": 2013,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Those who consume fish and vegetable frequently stand the chance of contacting the",
+    "options": [
+      "HIV/AIDs disease",
+      "Ebola disease",
+      "Typhoid and yellow fever disease",
+      "None of the above"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "8b82c6ce-7b52-4ee0-a305-7f6c3a7a83cf",
+    "year": 2013,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The primary function of the legislature is the",
+    "options": [
+      "monitoring the executive",
+      "making of laws",
+      "voting of bills",
+      "appointment of ministers"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "40e23a78-914a-4c42-95fa-ad81ee3f90d5",
+    "year": 2013,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Ejiro, the senior brother of Omonigho had fever last week. The doctor prescribed a certain drug for him, He was asked to take one tablet, three times a day for four days. He took the drug as recommend for the first and second day and stopped. Five days later he took one tablet in the morning and one again at night. Omonigho’s action can be said to be a kind of",
+    "options": [
+      "bad drug administration",
+      "drug Abuse",
+      "drug trafficking",
+      "Human trafficking"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "3bac7681-15c1-4b19-b966-4bb84ba33c4a",
+    "year": 2013,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "When a constitution is difficult to amend it is said to be",
+    "options": [
+      "rigid",
+      "flexible",
+      "written",
+      "federal"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "03e65b60-780f-4389-b125-b939154c8da2",
+    "year": 2013,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "If Omonigho had taken the tablet one three times a day for six days his action constitutes a kind of",
+    "options": [
+      "good drug administration",
+      "drug abuse",
+      "drug trafficking",
+      "none of the abuse"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "42445475-4821-4608-a1b2-4ac7e4a6877a",
+    "year": 2013,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Ejiro, who is not sick decide to take the same drug for the same duration as recommended for Omonigho by the doctor.Ejiro’s action can be described as a form of",
+    "options": [
+      "preventive measure",
+      "drug abuse",
+      "drug trafficking",
+      "Self help activity"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "053534e8-45ad-4f7e-92eb-3735f53ebd9e",
+    "year": 2013,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "As Mr Umukoro got to Oghara junction, near Sapele, he packed the bus and bought some roasted monkey bush meat. Some of the passengers in the bus followed suit, that day was a good Friday. On motion Mr Umukoro, the driver and some of the passengers were doing justice to the monkey bush meat. No sooner had they started than they were stopped and Mr Umukoro was fined by men of the FRSC. If the fine was proper which of the reasons bellow could be responsible for it",
+    "options": [
+      "some of the passengers ate the bush meat while the bus was on motion",
+      "Mr Umukoro, the driver was driving and eating at the same time",
+      "They were not supposed to eat monkey bush meat because they can contact the Ebola virus from it.",
+      "They were not expected to eat and any kind of meat on a good Friday"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "ded879bb-46dc-459f-8464-0bed537be8c6",
+    "year": 2013,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The Ebola virus sneaked into Nigeria through",
+    "options": [
+      "The Liberian born American, Mr Patrick Sawyer",
+      "The Ghanaian born American, Mr Patrick Sayer",
+      "Members of the Boko Haram",
+      "Monkeys and bats"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "dcb67d11-8554-4a8c-82da-401a95483cdf",
+    "year": 2013,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "As a citizen you can be deprived of your Fundamental Human Rights during",
+    "options": [
+      "Emergency Rule",
+      "Election period",
+      "National day celebration",
+      "National public holidays"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "cdcd03f9-b934-4fa6-99bd-6fd88444cc9c",
+    "year": 2013,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Malaria fever can be transmitted through",
+    "options": [
+      "hand shaking",
+      "eating of unbalanced diet",
+      "mosquito bite",
+      "eating of bush meat such as bat and monkey"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "e9e51b8c-9a9b-4c93-8073-3bc68ffa562c",
+    "year": 2013,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Plenty of money in the society, not backed by commensurate productive activities can lead to",
+    "options": [
+      "deflation",
+      "inflation",
+      "National developmental",
+      "cashless society"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "447da65c-d7e1-45c6-aa4a-561be14e284b",
+    "year": 2013,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "In the year 2014, the Nigerian President Good luck Ebelle Jonathan  urged Nigerians to .......... the rumors  that drinking and bathing with salt water prevents or cures Ebola virus",
+    "options": [
+      "ignore",
+      "accept",
+      "welcome",
+      "embrace"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "dfabeade-af1e-41ec-bc05-dae76e1694f8",
+    "year": 2013,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The primary duty of the army is to",
+    "options": [
+      "execute the law",
+      "interpret the law",
+      "overthrow the government when there is anarchy",
+      "defend the country against external aggression"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "2818d7b9-5376-41cf-84ce-19b88fba29f0",
+    "year": 2013,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The first known outbreak of Ebola was in ................",
+    "options": [
+      "2014, in Sierra Leone",
+      "1976, in a remote village near the Ebola River in Congo",
+      "2014, in port Harcourt, Nigeria",
+      "Enugu, during the Nigeria - Biafra war"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "738aa67f-8189-4042-80e9-2791849c60b8",
+    "year": 2013,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Before crossing the road you are expected to ...........",
+    "options": [
+      "Look left and then right",
+      "Look left, right and left again",
+      "Look back and left",
+      "Look forward for oncoming okada"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "34db76f9-5035-4a99-acc6-5a978c716e9e",
+    "year": 2013,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": ".............. was the capital of Nigeria before .................",
+    "options": [
+      "Abuja - Lagos",
+      "Lagos - Abuja",
+      "Ikeja - Abuja",
+      "Benin - Abuja"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "3fc4f728-cc59-48da-a8dd-d212689af970",
+    "year": 2013,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The primary duty of the police force is to",
+    "options": [
+      "Make law",
+      "Interpret the law",
+      "Deal with danfo and okada drivers",
+      "Non of the above"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "2b891f8c-3e49-4f2d-ad6f-829d7c865ba7",
+    "year": 2013,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The law is enforced by",
+    "options": [
+      "Military",
+      "Legislators",
+      "Police force",
+      "Area boys"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "dc8f68f9-cf2d-4e05-b389-92ce2f2f6e07",
+    "year": 2013,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is NOT an offence",
+    "options": [
+      "Tax avoidance",
+      "Tax evidence",
+      "Stealing by trick",
+      "Money laundering"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "66feb3c5-4b6a-4ca5-b863-58ec1fc5c362",
+    "year": 2013,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Some core Rights or Freedoms in the Universal Declaration of Human Rights of 1948 are",
+    "options": [
+      "The right to life and right to freedom of opinion and expression",
+      "The right to fight and smoke in the public place",
+      "The right to attack your enemies and the right to make slanderous speeches",
+      "None of the above"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "7ee0d0fa-7cfb-4513-9ee4-451c8d9d63fe",
+    "year": 2013,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Cultism can lead to",
+    "options": [
+      "Immoral activities and indiscipline",
+      "Maintenance of law and order in the society",
+      "Corrupt free society",
+      "Sound cultural development"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "138b58df-53a6-423f-a2f7-43c505ba1a9c",
+    "year": 2013,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Popular participation can",
+    "options": [
+      "promote political awareness and education",
+      "Lead to political apathy",
+      "lead to the election of wrong leaders",
+      "to political instability"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "349d1e52-bca2-4514-af24-d22b7cf06694",
+    "year": 2013,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "One of the ways to prevent the spread of HIV/AIDs is",
+    "options": [
+      "Not to eat in fast food joints",
+      "Not to shake hands with anybody",
+      "To avoid any object contaminated with blood",
+      "Sleep under a mosquito net"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "c8b7a62a-087a-43a4-9e74-f4693ce3148f",
+    "year": 2013,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Nigeria became independent in ........... and a Republic in ................ Respectively",
+    "options": [
+      "1963 and 1960",
+      "1960 and 1963",
+      "1954 and 1960",
+      "None of the above"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "447465c2-1249-435a-9799-766347cfbfd8",
+    "year": 2013,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The process of enlightening or training citizens on their rights and responsibilities is known as",
+    "options": [
+      "Workshop training",
+      "Citizenship Education",
+      "Political Education",
+      "Citizenship Rights"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "884c201b-b8ef-42f1-9230-62959c6d5916",
+    "year": 2013,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The ideas, things or principles cherished by the people in a community are referred to as",
+    "options": [
+      "rights",
+      "culture",
+      "values",
+      "due process"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "0b181c08-484c-4a75-8dfe-d5f1ab0eee32",
+    "year": 2013,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The illicit or illegal business in the sales and \ttransportation of human beings for economic and other selfish purposes is known as",
+    "options": [
+      "Human capital development",
+      "Human traffic rule disobedience",
+      "Human trafficking",
+      "Mans inhumanity to man"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "4b1c7ea3-c2a9-4e32-9ac0-a519d2f28fc8",
+    "year": 2013,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "An indifference attitude towards political activities by the citizens of a state is termed",
+    "options": [
+      "political apathy",
+      "political unrest",
+      "political ideology",
+      "political disunity"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "4bde9a9c-2dea-4d6e-bf78-eb25daafe0d9",
+    "year": 2013,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "For which of these can someone be arrested while driving on a high way",
+    "options": [
+      "driving and laughing",
+      "driving and singing",
+      "driving and eating or receiving phone call",
+      "driving and crying"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "1f6cf4f4-4ff9-40de-9d3b-08b7ea394d3b",
+    "year": 2013,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is not a function of the Independent National Electoral Commission (INEC)?",
+    "options": [
+      "Administering oath of office to elected officers",
+      "Conducting periodic elections",
+      "Recruitment of electoral officers.",
+      "Registration of political parties"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "2b6687cd-ddba-4148-9375-4c40ab057cb8",
+    "year": 2014,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The upper legislative chamber of the National Assembly of Nigeria is also known as the",
+    "options": [
+      "honourables",
+      "house of commons.",
+      "house of lords",
+      "senate"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "487dce7f-7f45-40a3-ab1e-c86ffd854bc3",
+    "year": 2014,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Cooperation between one country and another can be described as",
+    "options": [
+      "bilateral",
+      "international",
+      "multilateral",
+      "multinational."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "e29bcb6f-2799-4b92-8885-9a277e27ca5f",
+    "year": 2014,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The “right to vote and be voted for” can only be enjoyed by Nigerian citizens who attain the age of",
+    "options": [
+      "13.",
+      "15.",
+      "16.",
+      "18."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "178537fa-379d-4c63-9006-55b98f94c63b",
+    "year": 2014,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "A representative of a commonwealth country in another member state is known as a / an.",
+    "options": [
+      "ambassador",
+      "attaché.",
+      "consul-general.",
+      "high commissioner."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "0abe0276-2bbf-4bff-a41c-56040bb52aa2",
+    "year": 2014,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The following are values that promote interpersonal relationship, except",
+    "options": [
+      "caring.",
+      "honesty.",
+      "patience",
+      "properties."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "109e90f4-2e90-4e8c-affe-66914add10a2",
+    "year": 2014,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The responsibilities of government to   its citizens include the following, except",
+    "options": [
+      "creating employment opportunity",
+      "maintenance of law and order",
+      "payment of property tax to its citizens",
+      "protection of lives and property"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "931f8436-5721-4b56-b3b0-cb1a52c6ee81",
+    "year": 2014,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Most African countries owed their creation to",
+    "options": [
+      "African Union (AU).",
+      "Commonwealth of Nations.",
+      "Ethnic and tribal leaders.",
+      "European Colonialists"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "2b701ed0-59e9-41ad-a3bb-d7d887386c5a",
+    "year": 2014,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The structure of the Nigerian legislature is - in nature",
+    "options": [
+      "bicameral",
+      "confederal",
+      "federal",
+      "unicameral"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "43d638cc-871c-46fa-8712-70df2c18d345",
+    "year": 2014,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The most effective approach towards the elimination of sexually transmitted diseases is by",
+    "options": [
+      "abstinence.",
+      "Casual sex.",
+      "use of condom.",
+      "use of drugs"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "03789e84-449a-48a9-a81a-18c1f6aa921b",
+    "year": 2014,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The first executive president of Nigeria is/was",
+    "options": [
+      "Abubakar Tafawa Balewa",
+      "Goodluck Jonathan",
+      "NnamdiAzikiwe.",
+      "Shehu Shagari."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "63080635-85c4-4e56-9e64-022856a1f43b",
+    "year": 2014,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "One of the aims of citizenship education is to produce students with",
+    "options": [
+      "creative skill.",
+      "high sense of entrepreneurial skill.",
+      "high sense of patriotism.",
+      "manipulative skills."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "f3c62496-ed02-4c6f-86c4-db0bd833efb5",
+    "year": 2014,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The symbol for the campaign against AIDs is Ribbon",
+    "options": [
+      "black",
+      "blue",
+      "green",
+      "red"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "dbe409cf-b2f0-4c92-90c7-50dde369135b",
+    "year": 2014,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "ln 2013, Nigeria celebrated her ______ independence anniversary",
+    "options": [
+      "50th",
+      "51st",
+      "52nd",
+      "54th"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "ea7448b0-2eef-4ce0-afb8-340e6e96b9de",
+    "year": 2014,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "In democracy, lack of press freedom leads to the denial of freedom of",
+    "options": [
+      "association",
+      "expression",
+      "movement",
+      "voting"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "e1cc1549-d520-4ddb-8f78-11ecd8075282",
+    "year": 2014,
+    "examType": "neco",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Who among the following could be described as the founding father of Nigerian nationalism?",
+    "options": [
+      "Nnamdi Azikiwe",
+      "Herbert Macauley",
+      "Ahmadu Bello",
+      "Obafemi Awolowo"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "b3a2c7ad-ac6c-4672-b95d-187066994043",
+    "year": 2014,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Rule of Law means",
+    "options": [
+      "supremacy of the law",
+      "absence of legal immunity",
+      "peace, order and stability",
+      "obedience to any authority"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "b3a38339-1c44-42e3-b06d-2fd6eaaddc24",
+    "year": 2014,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "A major characteristic of civil society is",
+    "options": [
+      "the desire to win election",
+      "corporate responsibility",
+      "social responsibility",
+      "political gerrymandering."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "12348ca8-981f-47d5-95b2-15988c706d4b",
+    "year": 2014,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Citizenship status is acquired through",
+    "options": [
+      "birth, indigenization, colonization and referendum",
+      "association, convention, naturalization and incorporation",
+      "birth, naturalization, honorary and registration",
+      "registration, inter-relationship, integration and declaration."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "74191e75-fdb2-474d-b46c-3bd9a1fc1d98",
+    "year": 2014,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Human Rights are basic natural rights which people enjoy primarily because they are",
+    "options": [
+      "members of a political party",
+      "international citizens",
+      "members of a community",
+      "human beings."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "6aeef691-6044-4729-a110-d750e34ba66f",
+    "year": 2014,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Interpersonal relationship exists when",
+    "options": [
+      "citizens pay their taxes regularly to inland revenue service",
+      "citizens are politically conscious and participate in voting",
+      "there is interaction between persons in a social setting.",
+      "groups share social interest and communal aspiration"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "f366d1c4-29d7-41c9-9a49-d91dc42a0111",
+    "year": 2014,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Cultism can be described to be",
+    "options": [
+      "amiable",
+      "attractive",
+      "dangerous",
+      "harmless."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "21cdeb9d-ef9b-489e-a940-4a535bb928f3",
+    "year": 2014,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Based on the statements above, the decision of the student on having a bullet proof vest shows that cultism",
+    "options": [
+      "spreads fear and terror.",
+      "is a training ground for armed forces.",
+      "breeds courageous graduates.",
+      "propagates self - defence."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "1a1b40f8-7f7a-4149-8d95-d6bf1b526dd1",
+    "year": 2014,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "It could be inferred from the statements above that cultism in schools could lead to",
+    "options": [
+      "sudden prosperity.",
+      "uninterrupted academic calender.",
+      "popularity on campus.",
+      "untimely death."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "66dcf708-84cf-456a-85ec-359a839e2f7f",
+    "year": 2014,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Victims of human trafficking are usually compelled to engage in",
+    "options": [
+      "lucrative employment",
+      "visiting tourist sites",
+      "part - time studies",
+      "forced labour."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "275d5893-2658-40f5-aea5-af924a35cad6",
+    "year": 2014,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "One habit which People Living With HIV/AIDS (PLWHAs) must avoid to remain healthy and productive is",
+    "options": [
+      "regular contact with healthy people.",
+      "self - pity and self - medication",
+      "participation in profitable ventures",
+      "pursuit of academic studies."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "61399da9-be45-4e01-8613-1a7ca7bc835f",
+    "year": 2014,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Youth empowerment is best described as the",
+    "options": [
+      "training given to individuals for acquiring means livelihood",
+      "practice of engaging in prospective career",
+      "provision of subsidized meals to the citizens by government,",
+      "mobilization of citizens for political rally."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "62f4e35a-ce8f-42be-8403-78a970e3ee0e",
+    "year": 2014,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The National Assembly, Presidency and Court which are inter - related and interdependent in our democracy constitute the",
+    "options": [
+      "tiers of government",
+      "types of democracy",
+      "forms of government.",
+      "arms of government"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "f8b1895d-9fbc-4e99-a533-9b1f85bd9d03",
+    "year": 2014,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "A system of government that listens to public opinion and tolerates opposition is",
+    "options": [
+      "dictatorial regime",
+      "capitalist regime",
+      "democratic regime",
+      "socialist regime"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "9b5c8b50-a448-4c8f-93ee-b13eaada3d74",
+    "year": 2014,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "A situation where most citizens fail to vote in elections could be described as political",
+    "options": [
+      "socialization",
+      "culture.",
+      "apathy",
+      "legitimacy"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "97c49e07-0c46-492e-84bc-ef4500a0915e",
+    "year": 2014,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following statements may be true about the behaviour of the candidates in the diagram?",
+    "options": [
+      "The candidates are doing what is ethical",
+      "Candidates involved in malpractice should be banned for life",
+      "Their action can also affect innocent candidates",
+      "Their misconduct will guarantee a reliable certificate"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "93a69dce-98c6-4f62-8467-d31d721d10b6",
+    "year": 2015,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Based on the above diagram, the candidates would not have cheated if",
+    "options": [
+      "they were well-spaced",
+      "there was an invigilator",
+      "they were hardworking",
+      "there was nobody to copy from"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "951e4de2-9f20-47bb-93bc-d22636ae3179",
+    "year": 2015,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "In which year did the United Nations General Assembly adopt the Universal Declaration of Human Rights?",
+    "options": [
+      "1945",
+      "1946",
+      "1947",
+      "1948"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "cefc679e-a9e8-40ec-a7ed-c3d85663d6c2",
+    "year": 2015,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Two forms of road signs are regulatory and",
+    "options": [
+      "punitive",
+      "informative",
+      "persuasive",
+      "inhibitive"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "7fff2a49-b146-4d1a-b9e3-9a2440866267",
+    "year": 2015,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following factors does not affect interpersonal relationship?",
+    "options": [
+      "Communication",
+      "Withdrawal",
+      "Compatibility",
+      "Forgiveness"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "8ff3688f-7f22-4e27-8585-615327e302d6",
+    "year": 2015,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The following cadre of students are the main target for campus cult membership except",
+    "options": [
+      "students from wealthy homes",
+      "students from influential parents",
+      "bold and morally sound students",
+      "wayward and fun-loving students"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "26647647-b80d-4ea2-b49b-7097a6147644",
+    "year": 2015,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The National Agency for Food and Drug Administration and Control (NAFDAC) was established in",
+    "options": [
+      "1993",
+      "1996",
+      "1999",
+      "2001"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "b377de53-d11e-402a-8b78-240cd64ef532",
+    "year": 2015,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "National Agency for the Prohibition of Traffic in Persons (NAPTIP) is an initiative of",
+    "options": [
+      "Federal Government of Nigeria",
+      "United States Agency for International Development",
+      "Woman Trafficking and Child Labour Eradication \tFoundation",
+      "United Nations Office on Drugs and Crime"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "3780c673-532b-44e2-a175-50c75e636c8d",
+    "year": 2015,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "World AIDS day is observed on",
+    "options": [
+      "20th May",
+      "30th July",
+      "27th August",
+      "1th December"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "8f7553d6-3c8b-4173-93b0-c4fd7a58cc9e",
+    "year": 2015,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "An enabling environment created to help an individual have effective control of his/her situation is known as",
+    "options": [
+      "reinforcement",
+      "empowerment",
+      "endowment",
+      "enhancement"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "374dad52-129d-4846-bba7-3dff61966cdb",
+    "year": 2015,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "In order to avoid undue interference in the process of governance, there should be",
+    "options": [
+      "clear cut separation of governmental powers",
+      "proper fusion of governmental powers and functions",
+      "more roles for traditional rulers in the governmental process",
+      "additional responsibility for local government council"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "23e882df-76d2-463b-8f70-28a53c9b1558",
+    "year": 2015,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Red-tapism is one the shortcomings of",
+    "options": [
+      "private enterprise",
+      "public service",
+      "non-governmental organization",
+      "pressure groups"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "6f4cfe4b-92fc-432b-82c4-981e9fba14d2",
+    "year": 2015,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "An ideology that aims at promoting national consciousness and identity is",
+    "options": [
+      "nationalism",
+      "socialization",
+      "civic culture",
+      "progressivism"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "b02a2679-d210-4eb7-b00c-4b1e39628836",
+    "year": 2015,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Human rights are described as inviolable mainly because they are",
+    "options": [
+      "authoritative declaration",
+      "enforceable everywhere",
+      "not to be unnecessarily taken away",
+      "legal declaration instruments"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "67cd6fa1-566e-4700-bb75-cbd15dde7a41",
+    "year": 2015,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Law and order can best be maintained in Nigeria through the",
+    "options": [
+      "prohibition of public protest",
+      "enforcement of rules and regulations",
+      "use of divide and rule policy",
+      "promotion of indigenization policy"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "7e5562f0-4678-465f-82aa-8d9a30b5d13d",
+    "year": 2015,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Orderliness can be defined as",
+    "options": [
+      "being punctual to work",
+      "studying diligently in school",
+      "doing things in a proper way",
+      "learning the Western way of life"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "08cf3556-5f86-488a-b0bb-24e773ef8d84",
+    "year": 2016,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The Traffic in Persons Prohibition and Administration Act was passed in Nigeria in",
+    "options": [
+      "December 2001.",
+      "October 2002",
+      "August 2003",
+      "April 2004."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "a402208b-6223-4e1e-97a6-7dc32210abdb",
+    "year": 2016,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The process of enabling someone to perform an action which adds value to his/her life is known as",
+    "options": [
+      "employment",
+      "recruitment",
+      "socialization",
+      "empowerment"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "1995f1b4-aced-470a-bd02-8719f30c47e2",
+    "year": 2016,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Rates are collected in Nigeria by",
+    "options": [
+      "Federal Inland Revenue Service",
+      "State Ministry of Finance",
+      "Local Government Councils",
+      "Council of Traditional Rulers"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "6f3bcaad-8753-48e1-9ea0-d2bffa0e7812",
+    "year": 2016,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The Fourth Schedule of the 1999 Constitution of Nigeria outlines the functions of",
+    "options": [
+      "federal government",
+      "local government",
+      "national government",
+      "state government"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "deca336b-c754-413d-8b6b-5055f1f48654",
+    "year": 2016,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Lack of interest in politics by citizens in the country is referred to as political",
+    "options": [
+      "ignorance",
+      "apathy",
+      "participation",
+      "socialization"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "f6d864b8-b753-4e34-9761-8495d0cdca67",
+    "year": 2016,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following instruments is not used by a civil society group?",
+    "options": [
+      "Propaganda",
+      "Boycott",
+      "Protest",
+      "Violence"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "ff998d50-b318-4efc-827b-a2c55066e2d2",
+    "year": 2016,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The administrative class in the public service is to",
+    "options": [
+      "implement policies",
+      "formulate policies",
+      "veto policies",
+      "oversee policies"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "4d6a3e83-d271-4627-8f3f-39b26a0137ee",
+    "year": 2016,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "“We the people of the Federal Republic of Nigeria” is usually the opening phrase of the preamble to",
+    "options": [
+      "coup announcement",
+      "government gazettes",
+      "constitution",
+      "mansard"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "1f23db2a-c100-4a1a-b324-aa88855d5259",
+    "year": 2016,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "One of the responsibilities of a good citizen is to",
+    "options": [
+      "possess an international passport",
+      "enjoy all amenities provided by government",
+      "serve the country when required",
+      "develop his potentialities to the fullest"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "51d6c06b-e203-4655-868b-de835e976341",
+    "year": 2016,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Naturalized citizens cannot be denied their legal status as members of a country unless if they",
+    "options": [
+      "are jailed for one year within seven years of acquiring citizenship",
+      "are found guilty to be spies or secret agents for another country",
+      "refuse to represent the country in an international sporting event",
+      "give adequate information to the host country"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "43c90070-7099-4095-b489-303460917894",
+    "year": 2016,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Citizenship education influences an individual to be",
+    "options": [
+      "patriotic",
+      "educated",
+      "complacent",
+      "competent"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "6385036a-98ba-4e54-9f3a-bd10b488a2be",
+    "year": 2016,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is not an example of orderliness?",
+    "options": [
+      "Listening skill",
+      "Driving skill",
+      "Decorum",
+      "Deviance"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "39709d1c-1441-4f1f-93fe-32e2e5eac338",
+    "year": 2016,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following statements is not correct?",
+    "options": [
+      "Valid driver’s license must be obtained before attempting to drive",
+      "Flowing garment can be worn on a motorcycle or bicycle",
+      "Headlights should be used during unfavourable weather",
+      "Drivers must not engage in distractive activities while driving"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "1bc90351-b20e-4be1-90b2-e3b9cd146ec3",
+    "year": 2016,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Cultism can best be discouraged through",
+    "options": [
+      "mentoring of cultists by the rich",
+      "provision of jobs for cultists",
+      "sensitization on the dangers of cultism",
+      "establishment of cultists support groups"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "36ac331c-d87e-491e-91dc-4c8691f37f09",
+    "year": 2016,
+    "examType": "waec",
+    "subject": "civic-education",
+    "topic": null,
+    "imageUrl": null
+  }
+]
