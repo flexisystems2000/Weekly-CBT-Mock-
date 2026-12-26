@@ -1,0 +1,5534 @@
+[
+  {
+    "question": "Which aid to trade primarily facilitates the movement of goods from producer to consumer?",
+    "options": [
+      "Banking",
+      "Transport",
+      "Insurance",
+      "Advertising"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "A wholesaler breaks bulk mainly because retailers generally",
+    "options": [
+      "prefer to buy smaller quantities than manufacturers produce",
+      "cannot sell branded goods",
+      "must manufacture the goods themselves",
+      "provide insurance to producers"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A trader buys goods on credit and later pays through a bank transfer. Which pair of aids to trade is most directly involved?",
+    "options": [
+      "Warehousing and advertising",
+      "Banking and credit",
+      "Transport and insurance",
+      "Communication and packaging"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Which activity is most clearly foreign trade?",
+    "options": [
+      "A Lagos retailer buying from a Kano wholesaler",
+      "A Nigerian firm importing machinery from Germany",
+      "A farmer selling maize at a local market",
+      "A manufacturer selling to a nearby retailer"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "A document issued by a carrier acknowledging receipt of goods for transport by sea is the",
+    "options": [
+      "bill of lading",
+      "cheque",
+      "invoice",
+      "credit note"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "The major commercial advantage of warehousing is that it",
+    "options": [
+      "eliminates all risks of theft",
+      "bridges the time gap between production and consumption",
+      "removes the need for transport",
+      "guarantees higher prices"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Which function of advertising is most directly concerned with introducing an unknown product to potential buyers?",
+    "options": [
+      "Informative function",
+      "Protective function",
+      "Accounting function",
+      "Insurance function"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A retailer insured against fire suffers a covered fire loss. The principle that requires compensation to reflect the actual loss is",
+    "options": [
+      "utmost good faith",
+      "indemnity",
+      "subrogation",
+      "contribution"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Which trade term indicates that the seller bears responsibility for delivering goods to the named destination, subject to the agreed terms?",
+    "options": [
+      "Free on board only",
+      "Delivered terms",
+      "Cash discount",
+      "Trade discount"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "A commercial agent differs from a wholesaler mainly because the agent generally",
+    "options": [
+      "takes ownership of the goods before resale",
+      "acts on behalf of another party without necessarily taking ownership",
+      "manufactures the goods",
+      "always sells only to final consumers"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Which is an example of visible export?",
+    "options": [
+      "A Nigerian company receives payment for consultancy abroad",
+      "Nigeria exports cocoa beans",
+      "A Nigerian tourist buys a foreign airline ticket",
+      "A foreign investor buys Nigerian shares"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "A letter of credit is particularly useful in international trade because it",
+    "options": [
+      "eliminates all transport costs",
+      "provides assurance of payment subject to stated conditions",
+      "replaces customs authorities",
+      "guarantees that goods cannot be damaged"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Which combination best represents aids to trade rather than branches of production?",
+    "options": [
+      "Banking, insurance and transport",
+      "Mining, farming and fishing",
+      "Manufacturing, construction and mining",
+      "Agriculture, forestry and fishing"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A retailer receives goods that are damaged and returns them to the supplier. The document commonly issued by the supplier to record the reduction in the customer's account is a",
+    "options": [
+      "debit note",
+      "credit note",
+      "statement of account",
+      "pro-forma invoice"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Which factor most directly explains the need for communication as an aid to trade?",
+    "options": [
+      "Goods cannot exist without messages",
+      "Buyers and sellers need information to coordinate commercial decisions",
+      "Communication physically transports goods",
+      "Communication removes all business risk"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Commerce is best described as the",
+    "options": [
+      "production of goods only",
+      "exchange and distribution of goods and services together with activities that facilitate trade",
+      "consumption of goods by households",
+      "manufacturing of finished products only"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following is NOT a function of commerce?",
+    "options": [
+      "Facilitating exchange",
+      "Moving goods to consumers",
+      "Providing finance for trade",
+      "Growing crops"
+    ],
+    "answer": "D"
+  },
+  {
+    "question": "A person who buys goods mainly for personal use is classified as a",
+    "options": [
+      "wholesaler",
+      "retailer",
+      "consumer",
+      "broker"
+    ],
+    "answer": "C"
+  },
+  {
+    "question": "Which activity belongs directly to trade?",
+    "options": [
+      "Mining iron ore",
+      "Buying and selling goods",
+      "Manufacturing cement",
+      "Growing rice"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Home trade takes place",
+    "options": [
+      "only between two continents",
+      "within the boundaries of a country",
+      "only through seaports",
+      "only between manufacturers"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "A trader who buys goods in large quantities from producers and sells them in smaller quantities to retailers is a",
+    "options": [
+      "consumer",
+      "wholesaler",
+      "broker",
+      "manufacturer"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Which channel of distribution is the shortest?",
+    "options": [
+      "Producer → Wholesaler → Retailer → Consumer",
+      "Producer → Agent → Wholesaler → Retailer → Consumer",
+      "Producer → Consumer",
+      "Producer → Retailer → Consumer"
+    ],
+    "answer": "C"
+  },
+  {
+    "question": "One major disadvantage of a long channel of distribution is that it may",
+    "options": [
+      "reduce the number of middlemen",
+      "increase the final price of goods",
+      "eliminate transportation",
+      "make goods available immediately"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Which type of retailer normally sells goods directly to final consumers in very small quantities?",
+    "options": [
+      "Wholesaler",
+      "Retailer",
+      "Manufacturer",
+      "Importer"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "A broker is mainly an intermediary who",
+    "options": [
+      "takes ownership of goods permanently",
+      "brings buyers and sellers together for a commission",
+      "manufactures goods for retailers",
+      "provides transport free of charge"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following is a characteristic of a sole proprietorship?",
+    "options": [
+      "It must have at least seven owners",
+      "Ownership and control are usually concentrated in one person",
+      "It is owned by shareholders",
+      "It must be managed by a board of directors"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "The greatest advantage of sole proprietorship is generally",
+    "options": [
+      "limited liability",
+      "ease of decision-making",
+      "perpetual succession",
+      "large capital base"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "A major disadvantage of sole proprietorship is",
+    "options": [
+      "quick decision-making",
+      "personal attention to customers",
+      "limited access to large amounts of capital",
+      "simple formation"
+    ],
+    "answer": "C"
+  },
+  {
+    "question": "In a partnership, the document containing the terms agreed upon by the partners is called the",
+    "options": [
+      "memorandum of association",
+      "articles of association",
+      "partnership agreement",
+      "prospectus"
+    ],
+    "answer": "C"
+  },
+  {
+    "question": "Which business form has a separate legal personality from its owners?",
+    "options": [
+      "Sole proprietorship",
+      "Partnership",
+      "Registered company",
+      "Family business"
+    ],
+    "answer": "C"
+  },
+  {
+    "question": "The liability of shareholders in a company limited by shares is generally limited to",
+    "options": [
+      "all the company's debts",
+      "the amount unpaid on their shares",
+      "their personal assets",
+      "the company's annual profit"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Which feature distinguishes a public limited company from a private limited company?",
+    "options": [
+      "A public company can generally offer its shares to the public",
+      "A public company has no shareholders",
+      "A private company must be owned by the government",
+      "A public company cannot employ workers"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A cooperative society is primarily formed to",
+    "options": [
+      "promote the common economic interests of its members",
+      "eliminate all forms of trade",
+      "operate only for government officials",
+      "prevent members from sharing profits"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "Which source of capital is most directly associated with the issue of shares by a company?",
+    "options": [
+      "Share capital",
+      "Trade credit",
+      "Bank overdraft",
+      "Hire purchase"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A business owned by two or more persons who agree to share profits is most likely a",
+    "options": [
+      "sole proprietorship",
+      "partnership",
+      "cooperative only",
+      "public corporation"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following is NOT a factor that normally determines the choice of form of business ownership?",
+    "options": [
+      "Amount of capital required",
+      "Degree of liability",
+      "Size and nature of the business",
+      "Colour of the owner's clothing"
+    ],
+    "answer": "D"
+  },
+  {
+    "question": "Occupation refers to the",
+    "options": [
+      "amount of money a person earns",
+      "regular activity through which a person earns a living",
+      "number of businesses in a country",
+      "total amount of goods produced"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following is classified as an extractive occupation?",
+    "options": [
+      "Teaching",
+      "Mining",
+      "Banking",
+      "Retailing"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "A farmer growing cocoa is engaged primarily in",
+    "options": [
+      "primary production",
+      "secondary production",
+      "tertiary production",
+      "commercial banking"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "Manufacturing belongs to secondary production because it",
+    "options": [
+      "extracts raw materials directly from nature",
+      "converts raw materials into finished or semi-finished goods",
+      "provides only personal services",
+      "involves only buying and selling"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following is an example of tertiary production?",
+    "options": [
+      "Fishing",
+      "Mining",
+      "Banking",
+      "Crop farming"
+    ],
+    "answer": "C"
+  },
+  {
+    "question": "The four basic factors of production are",
+    "options": [
+      "land, labour, capital and entrepreneur",
+      "money, machines, markets and managers",
+      "land, money, transport and labour",
+      "capital, banking, insurance and labour"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "The reward for the use of land as a factor of production is",
+    "options": [
+      "wage",
+      "interest",
+      "rent",
+      "profit"
+    ],
+    "answer": "C"
+  },
+  {
+    "question": "The reward for labour is",
+    "options": [
+      "Rent",
+      "Wages",
+      "Interest",
+      "Profit"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "The factor of production that organizes and combines the other factors while bearing business risk is the",
+    "options": [
+      "labourer",
+      "entrepreneur",
+      "consumer",
+      "wholesaler"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following is an example of direct service production?",
+    "options": [
+      "A tailor making clothes",
+      "A teacher providing lessons",
+      "A miner extracting coal",
+      "A farmer producing maize"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "An increase in the efficiency of workers resulting from training is most likely to increase",
+    "options": [
+      "labour productivity",
+      "land area",
+      "population density",
+      "the number of natural resources"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "Which statement best distinguishes production from consumption?",
+    "options": [
+      "Production creates or adds utility, while consumption uses goods and services to satisfy wants",
+      "Production always involves buying, while consumption always involves selling",
+      "Production is only agricultural, while consumption is only industrial",
+      "Production and consumption mean exactly the same thing"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "A firm sends an urgent instruction to a distant branch and requires proof of receipt. The most suitable channel is",
+    "options": [
+      "mass radio broadcast",
+      "registered electronic communication with acknowledgement",
+      "general newspaper advertisement",
+      "unaddressed circular"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Communication is most likely to fail when a message contains technical jargon unknown to the receiver. This is a",
+    "options": [
+      "physical barrier",
+      "semantic barrier",
+      "financial barrier",
+      "legal barrier"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "A company uses feedback after sending a message mainly to determine whether",
+    "options": [
+      "the sender has been promoted",
+      "the receiver understood the message",
+      "the message was expensive",
+      "the channel is legally owned"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Which situation best illustrates upward communication?",
+    "options": [
+      "Manager gives staff new targets",
+      "Worker submits a complaint to the manager",
+      "Head office issues a circular",
+      "A firm advertises to consumers"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "A business needs confidential, detailed discussion with an overseas supplier in real time. Best medium?",
+    "options": [
+      "Public social-media post",
+      "Video conference with access controls",
+      "Newspaper advert",
+      "Bulk unaddressed mail"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "A written business message should put its main purpose early primarily to improve",
+    "options": [
+      "ambiguity",
+      "clarity and efficiency",
+      "informal rumour",
+      "message distortion"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "The grapevine in an organisation is best described as",
+    "options": [
+      "formal downward communication",
+      "informal communication network",
+      "official annual report",
+      "external statutory notice"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "A company receives conflicting instructions through two channels. The main problem is",
+    "options": [
+      "overcapitalisation",
+      "inconsistent communication",
+      "excessive division of labour",
+      "product differentiation"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Which is the strongest advantage of a written contract over an oral agreement in a complex transaction?",
+    "options": [
+      "It eliminates all disputes",
+      "It provides a durable record of agreed terms",
+      "It never requires interpretation",
+      "It guarantees payment"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "A receiver paraphrases a message and asks the sender to confirm it. This practice is called",
+    "options": [
+      "encoding",
+      "feedback/check-back",
+      "noise",
+      "broadcasting"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "A circular is most appropriate when management wants to",
+    "options": [
+      "negotiate privately with one buyer",
+      "communicate the same notice to many employees",
+      "replace all face-to-face communication",
+      "send a perishable product"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Which is a likely consequence of excessive information in a single message?",
+    "options": [
+      "Improved retention in every case",
+      "Information overload and missed priorities",
+      "Guaranteed accuracy",
+      "Elimination of noise"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "The major divisions of Commerce are",
+    "options": [
+      "import, export and transport",
+      "trade, communication and warehousing",
+      "trade and auxiliaries to trade",
+      "exchange, consumption and production"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "ab2b13ff-584c-4fbf-8c6d-f3bf076baff2",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following statements is not true?",
+    "options": [
+      "Commercial services are the life blood of a country economic system",
+      "There cannot occur commercial services until goods have been produced.",
+      "Without commercial services most goods and services will not be produced",
+      "There is no stage of production that does not employ commercial services."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "7e1112e1-70b2-41de-9271-42449d24284b",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The three main divisions of production include industrial",
+    "options": [
+      "commercial and banking services",
+      "commercial and services",
+      "transportation and services",
+      "manufacturing and services"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "d034cfa9-2acf-45d7-88aa-00d9751cd5ee",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is one of the functions of commerce?",
+    "options": [
+      "Manufacturing",
+      "Growing of tomatoes",
+      "Storage of goods",
+      "Construction of Roads"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "3a6d2554-6412-4e23-9953-fb7c9b068f7a",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following does not belong to the extractive industry?",
+    "options": [
+      "Farming",
+      "Insuring",
+      "Mining",
+      "Drilling"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "c729207f-1472-49c8-8d6c-4075a9d8419f",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The average stock is",
+    "options": [
+      "N=2000",
+      "N=3000",
+      "N=5000",
+      "N=6000"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "2e96c56e-20e7-4a56-9a84-151e70adb5ac",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The cost of goods sold is",
+    "options": [
+      "N=6000",
+      "N=10000",
+      "N=42000",
+      "N=16000"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "bb097d2b-b947-4e83-a01d-06f704317be3",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The oldest and commonest form of business in Nigeria is",
+    "options": [
+      "partnership",
+      "the co-operative society",
+      "sole proprietorship",
+      "joint stock venture"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "2fab8105-9d68-4bde-91bc-e14945081456",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "If a retailer Mr. Aigbojie buys goods manufactured by Adefila Limited from wholesaler Mrs. Jumai, who will prepare the delivery note?",
+    "options": [
+      "Mr. Aigbojie",
+      "Adefila Limited",
+      "Mr. Jumai",
+      "Mr. Aigbojie and Adefila Limited"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "0968b0e4-1981-413f-8fc9-ab73b69986ff",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is not a factor of production?",
+    "options": [
+      "Capital",
+      "land",
+      "Labour",
+      "Staffing"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "62352756-f072-4a41-a8ff-d7429dc64126",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "In which class of occupation would you place a taxi-driver?",
+    "options": [
+      "Extractive",
+      "Indirect services",
+      "Personal services",
+      "Commercial services"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "05f78068-743d-491b-b713-5ff2a8276ed1",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The purpose of issuing a credit note is to",
+    "options": [
+      "correct errors of overcharging",
+      "correct errors of undercharging",
+      "write off  bad debts",
+      "encourage immediate payment"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "67754958-841d-4d66-802d-c64e1df45928",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The exchange of goods for other goods in home trade is known as",
+    "options": [
+      "entrepot trade",
+      "home trade",
+      "barter trade",
+      "foreign trade"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "2cba0fd7-3abf-4c13-acf6-2c2fb219167d",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following advertising media combines the advantages of sound and motion?",
+    "options": [
+      "Radio",
+      "Neon signs",
+      "Press",
+      "Television"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "083bce8f-3026-4561-acdf-433ad7401ebf",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is a form of sales promotion?",
+    "options": [
+      "Promotion through radio",
+      "Advertising by television",
+      "Distributing printed sales literature",
+      "Offering free samples to customers"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "5a9cb155-f2f9-449d-a0a8-8a49a67db691",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The major factors that facilitate merchandising are",
+    "options": [
+      "communication, advertising and banking",
+      "trading, warehousing and production",
+      "management, insurance and advertising",
+      "banking, insurance and transportation."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "d0963a4c-008f-4032-8e90-db1d66a6960c",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Production involves",
+    "options": [
+      "making goods available where and when needed",
+      "changing the form of goods, moving and making them available as needed",
+      "the manufacturing of goods and provision of services",
+      "the assembling of all necessary parts to produce a finished product."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "1711b676-6a48-40ec-b925-300c52012a84",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The application of division of labour should generally bring about",
+    "options": [
+      "increase in the quantity of goods and services",
+      "increase in the variety of goods and services",
+      "cheapness of goods and services",
+      "cost efficiency in the production of goods and services."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "cc177a33-9d87-4f33-a6d5-709a96bdff3c",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The term Plc implies that the shares are available",
+    "options": [
+      "to the public at the company",
+      "privately on the stock exchange",
+      "publicly on the stock exchange",
+      "publicly in commercial banks."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "dc0c5515-f56d-4072-aed0-75b9c03348f8",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of these is both merit and demerit in partnership?",
+    "options": [
+      "The number of partners",
+      "Its unlimited nature",
+      "The bearing of risk",
+      "The withdrawal of a major partner."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "3a96799a-5c72-4a2c-ac14-6996ef1e6176",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The measure of independence available to the individual business units that come together is the main difference between",
+    "options": [
+      "vertical and horizontal, integration",
+      "mergers and acquisitions",
+      "consortium and amalgamation",
+      "trust and cartel."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "dced31c0-d373-450b-ad9d-3e96943a23b9",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Government policies relating to the establishment and operations of businesses are targeted at",
+    "options": [
+      "increasing the profits of business owners",
+      "the general improvement of the economy",
+      "even spread of facilities and employment",
+      "diversification and expansion of businesses."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "c3fae22a-ef9e-48b9-971b-b300276ca1f5",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "On liquidation of a public limited liability company, the residual owners are the",
+    "options": [
+      "creditors",
+      "ordinary   shareholders",
+      "preference shareholders",
+      "debenture holders."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "14d96f3f-9f0b-48a6-8a9f-81ae7dc99c13",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Bank overdraft as a short term source of fund is",
+    "options": [
+      "an overdrawn account",
+      "granted to a newly opened account",
+      "repayable after more than a year",
+      "a current liability."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "bcd8c285-3060-438d-8cf3-7a65acdc10d5",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The share capital value that forms part of the balance sheet total is the",
+    "options": [
+      "paid-up share capital",
+      "called-up share capital",
+      "authorized share capital",
+      "issued share capital."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "29589b8e-060a-4d10-83f8-7604a723b733",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The main factors militating against the rapid growth of trade in Nigeria are",
+    "options": [
+      "inadequate transportation network and huge capital outlay",
+      "lack of motivation and government attitude towards trade",
+      "lack of good transportation network and insecurity of investments",
+      "huge capital outlay and government attitude to trade."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "ec9ce6d3-f5b4-4334-87a9-0b4e50a4245e",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The current trends in retailing competition in Nigeria are",
+    "options": [
+      "advertising and sales promotion strategies",
+      "branding, enterprising and differentiation of goods and services",
+      "self-service, after-sales services and branding strategies",
+      "after-sales services and sales promotion strategies."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "4519a6ad-79c5-44c1-95ce-4920fe898ba9",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The function of a merchant wholesaler is to",
+    "options": [
+      "buy in bulk, store and sell to retailers as desired",
+      "possess title to the goods, store and sell to retailers",
+      "bring buyers and sellers together",
+      "find markets for producers’ finished goods."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "cf779f9a-7fad-428c-860c-60c6883679bd",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "An invoice can be described as a",
+    "options": [
+      "contractual agreement for the sale of goods",
+      "document specifying quantity, description, prices and total value of purchases",
+      "receipt containing necessary information about the goods",
+      "letter specifying the contractual sales of goods between two parties."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "8cf451e5-25a6-4641-8fe8-d421abc7112a",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Ocean liners are subdivided into",
+    "options": [
+      "passenger liners and cargo liners",
+      "coastal liners and cargo liners",
+      "cargo liners and tramp liners",
+      "passenger liners and tramp liners."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "68d71173-421d-4f70-b535-2555c7c6c3e1",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following can be defined as trade and aids to trade?",
+    "options": [
+      "Advertising",
+      "Commerce",
+      "Wholesaling",
+      "Retailing"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "178b9faa-a866-4e95-b70c-23ba0eca15a6",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is not a source of finance to a sole proprietor?",
+    "options": [
+      "Trade Credit",
+      "Overdrafts",
+      "Debentures",
+      "Leasing of equipment"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "06c7f8e7-5529-4583-adc1-bcb6fe36b67b",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Partners who allow their names to be used in a partnership but do not take part in the management of the business are",
+    "options": [
+      "active partners",
+      "limited partners",
+      "general partners",
+      "nominal partners"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "47b2d13f-79d8-4ade-a76b-7cc43ea7ab24",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "A private company is one which",
+    "options": [
+      "must publish its audited account",
+      "floats its shares on the stock exchange market",
+      "restricts the rights to transfer its shares",
+      "is owned by a maximum of twenty members merger"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "1a3167d8-b501-46e0-a79f-3da38c18d487",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The coming together of two or more firms at different stages of production is",
+    "options": [
+      "horizontal merger",
+      "vertical merger",
+      "amalgamation",
+      "cartel"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "6a464b98-97ed-4188-bedf-e3d038faeffc",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The total value of fixed and current assets is?",
+    "options": [
+      "working capital",
+      "capital employed",
+      "Fixed capital",
+      "capital owned"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "46fa1f28-7a10-49b8-8fe9-fcfa0c14e5d5",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "What is P in the above equation?",
+    "options": [
+      "Purchases returns",
+      "Net Profit",
+      "Sales",
+      "Carriage outwards"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "586c4192-6504-4c35-98e2-955ccc1ea32f",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "What is G in the above equation?",
+    "options": [
+      "Sales returns",
+      "Carriage inwards",
+      "Purchases",
+      "Sales"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "5e0a1b37-d95f-4615-bd92-c483aaa02229",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is true about cumulative preference shares?",
+    "options": [
+      "Unpaid dividends are carried forward",
+      "Shareholders can secure capital refund on demand",
+      "Shareholders are entitled to further share of profit",
+      "Dividends are paid into a special account"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "81346153-44b3-4540-8b81-ea08466d5186",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "A debenture is mortgaged when it is",
+    "options": [
+      "not secured on the assets of a company",
+      "secured on the assets of a company",
+      "irredeemable",
+      "redeemable"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "ea3fab64-ee7e-4d49-a1a1-f5a4af0703ac",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "A retail outlet which sells a fairly narrow range of goods with a number of branches in different towns is a",
+    "options": [
+      "supermarket",
+      "mail-order shop",
+      "mobile shop",
+      "multiple shop"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "890bc497-6d65-4a6a-9d26-3a0a70668f3a",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "A consignment note is used when",
+    "options": [
+      "goods are wrapped and labeled for easy identification",
+      "goods are dispatched to agents through transporters",
+      "damaged goods are being returned",
+      "there is over-invoicing"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "c24ef09b-3070-41ea-92a0-5e3c751b1e38",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is not contained in an advice note?",
+    "options": [
+      "Type of goods",
+      "Price of goods",
+      "Date of dispatch",
+      "Means of dispatch"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "2c673140-8e5a-4a19-8d10-d4034a34aa0c",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "A refund of the duty collected on goods imported and processed for re- export is",
+    "options": [
+      "excise duty",
+      "excise draw back",
+      "preferential duty",
+      "value added tax"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "3c568d82-3023-413f-90ba-c28fec4813a7",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "When a country’s total visible and invisible exports are more than its visible and invisible imports, it has",
+    "options": [
+      "favourable balance of payments",
+      "favourable balance of trade",
+      "unfavourable balance of trade",
+      "unfavourable balance of payments"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "46f1d8ab-542d-4fda-9a10-8e186ac81199",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The pivot on which the wheel of commerce rotates is",
+    "options": [
+      "tariff",
+      "trade",
+      "taxation",
+      "price."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "353fcb57-9651-4ff7-b5b3-2c830350b736",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "A distinguishing characteristic of labour is that it is",
+    "options": [
+      "constant",
+      "expensive",
+      "mobile",
+      "cheap"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "ad7a9a0f-0f8a-40ce-a9d3-79631bebf1bf",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Land as a factor of production does not vary in",
+    "options": [
+      "quantity",
+      "nature",
+      "quality \t\t\t\t.",
+      "cost."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "de700362-2cc4-4af8-b5b5-0ebbc1191eb5",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following services does a lawyer render?",
+    "options": [
+      "industrial services",
+      "indirect services",
+      "direct services",
+      "commercial services."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "66d5629a-e5ec-499c-8c18-47733ebdf977",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The partner that only contributes part of the capital used in the formation and running of a business is known as",
+    "options": [
+      "a passive partner",
+      "an active partner",
+      "a dormant partner",
+      "a nominal partner."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "cf861d90-da5f-4c55-afe5-fc3dfec8ae1b",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "One major advantage of a credit and thrift cooperative is that",
+    "options": [
+      "it can approach government for a loan",
+      "it encourages saving habits",
+      "there are no legal restrictions",
+      "each member has a vote during meetings."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "2c416a8b-d7c4-41d4-976f-16a33b697a45",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "A form of ownership which exploits the strength of one partner to remedy the weaknesses of the other is a",
+    "options": [
+      "joint partnership",
+      "cooperative",
+      "corporation",
+      "joint venture."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "c2f58a07-6632-47bb-9194-f7f447efd89d",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "At the collapse of a business enterprise, the person appointed to dispose of the assets is called",
+    "options": [
+      "a broker",
+      "an auctioneer",
+      "a liquidator",
+      "an auditor."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "e901766f-0038-457d-b328-f76118a9aaf4",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Entrusting the management of a company to the courts to enable the settlement of the company’s obligations is an indication of",
+    "options": [
+      "distress",
+      "closure",
+      "bankruptcy",
+      "liquidation."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "3eae8b55-b68c-4041-aebe-3e5091d7b0c4",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The financial instrument for borrowing in which the collateral is usually more than the amount borrowed is",
+    "options": [
+      "trust certificate",
+      "detachable warrant",
+      "mortgage bond",
+      "convertible securities."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "2baa858e-800c-49ab-b009-14e346704657",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "I.   Personal Savings, II.   Retained Earnings, III. Accrued Taxes. Which of the items above constitute internal sources of financing for companies?",
+    "options": [
+      "I and II",
+      "I and III",
+      "II and III",
+      "I, II and III."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "7d48e99c-5585-41e6-a491-22668c4487b1",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The difference between total current assets and total current liabilities of a business is known as",
+    "options": [
+      "quick ratio",
+      "liquidity ratio",
+      "working capital",
+      "circulating capital."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "ffbea202-c667-4f89-b8b1-1094ac299ab6",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "One of the reasons why wholesaling must continue is that",
+    "options": [
+      "the tax paid by wholesalers on their profit enhances national revenue",
+      "by creating artificial scarcity, the wholesaler is enhancing competition in the economy",
+      "the wholesaler provides technical advice to the retailer",
+      "the gap between manufacturers and retailers is reduced by wholesalers."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "5538dc6c-7baa-404f-90de-4664965c993c",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "A merchant wholesaler is referred to as",
+    "options": [
+      "del-credere agent",
+      "a broker",
+      "rack jobber",
+      "a factor."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "403bebaf-e534-4bef-95fc-a03d699a58c1",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "A pro-forma invoice is sent to inform a buyer about the",
+    "options": [
+      "quantity of goods",
+      "prices of goods",
+      "designation of goods",
+      "quality of goods."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "313bf9cc-6b0c-4ca8-b76a-a61e04622338",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The most important factor that delayed the development of commerce in Nigeria was",
+    "options": [
+      "the inefficient means of communication",
+      "that there were few entrepreneurs",
+      "the unavailability of infrastructure facilities",
+      "that there were few developed markets."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "0e4d84e8-7b85-41f6-b194-c18b8897c673",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Secondary production has to do with changing the",
+    "options": [
+      "shape of raw materials through construction operations",
+      "physical form of raw materials into finished goods",
+      "utility of raw materials by an engineering process",
+      "nature of raw materials through manufacturing processes."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "5b8367c5-e816-4714-9a15-c6082b7ab049",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The major responsibility of an entrepreneur is",
+    "options": [
+      "employing all factors of production in the business",
+      "coordinating and determining the proportion of what to produce",
+      "planning and organizing all activities in the business",
+      "directing and controlling all the affairs of the business."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "f773ab6f-cf2a-46a1-81dd-d04da55c60ea",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following best describes the scope of commerce?",
+    "options": [
+      "All forms of commercial exchanges and the manufacturing industry",
+      "Buying and selling and the construction industry",
+      "All occupational exchanges relating to industries and commercial activities",
+      "Buying and selling as well as the extraction of natural resources."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "018e07b2-849c-480b-a365-7be4bf5899c0",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Capital as a factor of production can be used as",
+    "options": [
+      "money that is regarded as asset",
+      "goods that are useful in business",
+      "input for further production",
+      "services that provide satisfaction"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "0a3d981e-9fa1-425a-ba49-7ecb2a8d58a1",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The agency that currently oversees the privatization and commercialization processes in Nigeria is the",
+    "options": [
+      "Securities and Exchange Commission",
+      "Technical Committee on Privatization and Commercialization",
+      "Nigerian Stock Exchange",
+      "Bureau of Public Enterprises."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "baaed956-64fb-4026-8da9-35b918aa09d8",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Okeze contracted to sell TV sets to Ojo. Unknown to them, the sets were stolen in transit.   This contract may be terminated on the grounds of",
+    "options": [
+      "bankruptcy",
+      "frustration",
+      "fraudulence",
+      "breach of contract."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "99a76d27-19f3-450f-9471-bf4d85fac076",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following countries are members the Lake Chad Basin Commission?",
+    "options": [
+      "Niger and Cameroun",
+      "Benin and Niger",
+      "Chad and Benin",
+      "Nigeria and Mali."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "8b713c2e-7553-49f5-bbb7-f12330396882",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "A core investor in the current phase of privatization in Nigeria is one who",
+    "options": [
+      "can afford to buy most the shares of the enterprises",
+      "will be at the core of the enterprises",
+      "can mobilize foreign currency equivalent to the value of the enterprises",
+      "has the technical know-how of the enterprises"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "7ffb8b49-56ef-46bc-b15e-f328cf7b9cae",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The agency in Nigeria which ensures that products conform to government quality specifications is the",
+    "options": [
+      "Standards Organization of Nigeria",
+      "Nigerian Consumers’ Association",
+      "Manufacturers’ Association of Nigeria",
+      "Nigerian Chamber of Commerce."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "89f19c6b-44d3-4b22-8c3d-5ae58ee29936",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Awarding scholarships and sponsoring sports by a business organization are examples of",
+    "options": [
+      "advertising strategy",
+      "economic responsibility",
+      "marketing strategy",
+      "social responsibility"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "6fb5f019-fa3f-4d07-9f8a-27c45acf86d0",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The commercialization of public enterprises aimed at",
+    "options": [
+      "increasing efficiency and making the enterprises self-sufficient",
+      "advertising a promoting the goods and services of the enterprises",
+      "increased assistance and patronage of the enterprises by the public",
+      "selling the goods and services of the enterprises."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "def6330e-4ccc-4aca-b75f-31e437d55d85",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "An author’s exclusive right to his published an unpublished works is known as",
+    "options": [
+      "authors right",
+      "constitutional right",
+      "patent right",
+      "copyright"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "13311765-f4b6-41dc-b182-caa92c2f726e",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Under the endowment policy, the money handed over to the insured at the expiration of the stipulated time or at death is the",
+    "options": [
+      "indemnity",
+      "surrender value",
+      "lump sum benefit",
+      "insurance premium"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "b0c4f6dd-96f9-42c1-8131-6b20c0cbb0f0",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The machine used for sending telex messages is known as a",
+    "options": [
+      "radar",
+      "fax machine",
+      "Dictaphone",
+      "teleprinter."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "d4050080-1da9-4828-b3de-aedeeb91ed08",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "An example of a service -rendering trade association is",
+    "options": [
+      "Nigerian Bar Association",
+      "Association of Nigerian Miners",
+      "Cocoa Farmers ’Association",
+      "Manufacturers ’Association of Nigeria."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "26310c5a-0c45-44d7-abf3-faa05240b35b",
+    "year": 2003,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "An obstacle to international trade is",
+    "options": [
+      "trade imbalance between   countries",
+      "availability of  local market",
+      "quantity and quality of labour",
+      "cost of finance"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "4d63b4fc-f4ef-4944-bada-1c0abeda7f49",
+    "year": 2003,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The right  of ownership with respect to goods or property is",
+    "options": [
+      "right of occupancy",
+      "proxy",
+      "title",
+      "certificate of occupancy"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "01f00e1f-1688-4795-9293-5e5886d360eb",
+    "year": 2003,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The main motive of chambers of commerce and trade associations is to",
+    "options": [
+      "assist government in achieving its objectives",
+      "protect the interest of consumers",
+      "maximize profit",
+      "protect and promote the interests of members"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "fd4dfd66-95ea-43fc-8cdd-f85aadbb948b",
+    "year": 2003,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "A pattern that shows the kinds of participants involved in the production, distribution and ultimate use of a product is referred to as",
+    "options": [
+      "selection",
+      "strategy",
+      "structure",
+      "synergy"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "ea6d6d2d-0847-4713-98e2-6eff6a074f24",
+    "year": 2003,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Goods that are manufactured or acquired by the seller after the contract of sale are",
+    "options": [
+      "specialty goods",
+      "future goods",
+      "specific goods",
+      "general goods"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "a507d4f7-a285-455d-a3d4-862834f248c6",
+    "year": 2003,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "What was the amount paid by Ojo?",
+    "options": [
+      "N382,500",
+      "N425,000",
+      "N363,375",
+      "N61,625"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "a3708d0f-170f-422f-8d86-e4fd23871b30",
+    "year": 2003,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "How much was the trade discount?",
+    "options": [
+      "N42,500",
+      "N27,500",
+      "N22,500",
+      "N20,000"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "42ff056f-0862-44e6-a750-d54f2382898e",
+    "year": 2003,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The basic function of the Nigerian Ports Authority is to",
+    "options": [
+      "ensure that the right caliber of personnel is  employed at the ports",
+      "coordinate and regulate the activities of  shipping lines",
+      "facilitate and control the movement of goods and services into and out of the country",
+      "coordinate the activities of all the seaports in the country"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "9d0f920d-7772-440c-bda4-a9c292b07238",
+    "year": 2003,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The concept that refers to the sale, transfer or exchange of goods and services is",
+    "options": [
+      "industry",
+      "trade",
+      "tariff",
+      "marketing"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "08c449f1-d05e-4ce0-8f69-fbdb358d9869",
+    "year": 2003,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "A guarantee given by one person or party to another in which \tthe integrity of the person is assured is",
+    "options": [
+      "fidelity",
+      "term assurance",
+      "subrogation",
+      "indemnity"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "e15ac0e1-8bc3-45d9-8ca0-ce17d59bf000",
+    "year": 2003,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "A firm that adapts itself to delivering the desired satisfaction more effectively and efficiently than its competitors is said to be practicing",
+    "options": [
+      "price concept",
+      "distribution concept",
+      "product concept",
+      "marketing concept"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "471510dd-ceea-471e-9e32-528e7ec63ca7",
+    "year": 2003,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The payment made periodically in respect of an insurance policy entered into is known as",
+    "options": [
+      "bond",
+      "commission",
+      "premium",
+      "surrender value"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "cbf80d9e-acab-40c1-920a-24585ab0e199",
+    "year": 2003,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "An example of service rendered by NIPOST is",
+    "options": [
+      "electronic mail",
+      "courier",
+      "telephone",
+      "mail delivery"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "2516c775-0316-4130-a874-d86028c1edeb",
+    "year": 2003,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The focal point of marketing is",
+    "options": [
+      "the competitor",
+      "the buyer",
+      "profit-making",
+      "sales"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "95bd6764-4f35-4dd7-a313-223efce55a6c",
+    "year": 2003,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Ships that sail across the ocean and operate on scheduled time are",
+    "options": [
+      "ferries",
+      "ocean liners",
+      "tramp steamers",
+      "coastal liner"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "ac13f706-312f-46c8-b60e-e7ce0f8ae421",
+    "year": 2004,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Non-insurable risks include",
+    "options": [
+      "gambling",
+      "damage to property",
+      "death",
+      "marine"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "6348c70a-4386-46f8-b4ce-daeb2a58488f",
+    "year": 2004,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The program that makes up the operating system in a computer is",
+    "options": [
+      "micro program",
+      "system flowchart",
+      "system software",
+      "syntax"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "27aa410c-0eea-4a68-8cac-29012ee6bc90",
+    "year": 2004,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "When an organization studies a market that is underserved by others and creates a product or service for the segment, it is engaged in",
+    "options": [
+      "market integration",
+      "market positioning",
+      "market orchestration",
+      "product differentiation"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "4b15224b-c502-4664-9055-7201e26c2122",
+    "year": 2004,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Coverage against unexpected events is called",
+    "options": [
+      "insurance",
+      "assurance",
+      "warranty",
+      "reinsurance"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "c8fa44be-f71e-4b5f-99c6-64b1b1d8a3f4",
+    "year": 2004,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "An insured risk which occurs accidentally as a result of defects in a ship is",
+    "options": [
+      "a voyage policy",
+      "a total loss",
+      "an emergency",
+      "a particular average"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "bf0f6034-c6e6-4c73-b3ea-dd275d6e85c0",
+    "year": 2004,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Communication enhances business activities by",
+    "options": [
+      "facilitating interaction between producers and consumers",
+      "facilitating interaction among media houses",
+      "ensuring the movement of goods from the producer to the consumer",
+      "keeping the goods safe until they are needed"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "0db09e68-43cf-4369-b99e-00c0aaa24a5e",
+    "year": 2004,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "In business, the computer is very important  especially in",
+    "options": [
+      "financial management",
+      "marketing management",
+      "educational  management",
+      "information management"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "3c9261f4-d9f3-4d50-b7e1-6011ce5f3119",
+    "year": 2004,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "What is the most important use of promotion in marketing?",
+    "options": [
+      "Persuasion",
+      "Conviction",
+      "Information",
+      "Education"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "6cc5d749-4acc-499f-a011-305e63074b9f",
+    "year": 2004,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The current highest decision-making body on  privatization and commercialization of public enterprises in Nigeria is the",
+    "options": [
+      "National Council on Privatization",
+      "Securities and Exchange Commission",
+      "Nigeria Investment Promotion Commission",
+      "Bureau of Public Enterprises"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "f968da37-81e5-46e3-b52f-a67b130d0408",
+    "year": 2004,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "The members of the Niger Basin Commission  include",
+    "options": [
+      "Guinea, Ghana and Niger Republic",
+      "Burkina Faso, Guinea and Nigeria",
+      "The Gambia, Benin Republic and Chad Republic",
+      "Nigeria, The Gambia and Cameroon"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "a4851c07-7ea6-4020-9362-e93e58ad8325",
+    "year": 2004,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Business environment refers to all elements that are",
+    "options": [
+      "outside an organization but relevant to its operations",
+      "inside an organization but irrelevant to its operations",
+      "internal to an organization and relevant to its operations",
+      "external to an organization but indirectly related to its  operations"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "2998f269-c248-4f9f-9a73-f9f63f78f116",
+    "year": 2004,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Consumer rights include the right to",
+    "options": [
+      "credit",
+      "free samples of a product",
+      "redress",
+      "a share of profits"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "4c8654f2-a796-44ea-8f6e-269876d15a5b",
+    "year": 2004,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "One important requirement for the membership of the ECOWAS is",
+    "options": [
+      "integrity",
+      "independence",
+      "landmass",
+      "population"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "4fd6d431-5214-4f1d-a72f-1fb391f612cd",
+    "year": 2004,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "In Nigeria, the body that ensures that its members operate according to their professional ethics is the",
+    "options": [
+      "SON",
+      "NPF",
+      "MAN",
+      "NAFDAC"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "b2f01391-3ce1-4ff9-bc8a-50fd10db0204",
+    "year": 2004,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "A floating policy is an example of",
+    "options": [
+      "marine insurance",
+      "actuaries insurance",
+      "motor insurance",
+      "fire insurance."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "327ef82f-9aa9-4545-981a-787411bfb36a",
+    "year": 2005,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": null,
+    "imageUrl": null
+  },
+  {
+    "question": "Efforts geared towards establishing and maintaining good image for a company is termed",
+    "options": [
+      "human relations",
+      "professional relations",
+      "public relations",
+      "trade relations"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "813666ad-f801-4064-a693-4dd58dfaa69d",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "marketing-and-advertising",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is sent as a reply to an inquiry?",
+    "options": [
+      "Tender",
+      "Estimate",
+      "Statement",
+      "Quotation"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "b271f4ca-b91e-465f-beba-677fe133fe86",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following statements best describes net profit? The excess of",
+    "options": [
+      "total revenue over total expenditure",
+      "total capital income over expenditure",
+      "sales over purchases",
+      "total capital formation over capital consumption"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "283d3157-25e4-451c-afee-d85c7cf2a53c",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "A business is in existence primarily to",
+    "options": [
+      "make profit",
+      "provide goods and services",
+      "provide employment",
+      "compete with others in business"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "6d9075f0-f438-49cb-8d31-99ae13cc3ce7",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "business-units",
+    "imageUrl": null
+  },
+  {
+    "question": "A number of shops under one roof is the feature of a",
+    "options": [
+      "supermarket",
+      "chain store",
+      "department store",
+      "mail order business"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "cb5f9d43-e506-410c-a418-9f1fc1e228ad",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "trade",
+    "imageUrl": null
+  },
+  {
+    "question": "An agreement between two parties which will give rise to enforceable rights and obligation is known as",
+    "options": [
+      "a warrant",
+      "a contract",
+      "a consideration",
+      "an offer"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "d541af58-e01e-4d44-a0a1-a3a2294f36b0",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "political-concepts",
+    "imageUrl": null
+  },
+  {
+    "question": "Auctions and Tenders become binding when they are",
+    "options": [
+      "accepted",
+      "offered",
+      "received",
+      "advertised"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "57c5c64d-3f85-40d4-b101-19cb6dee936d",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "microeconomics",
+    "imageUrl": null
+  },
+  {
+    "question": "The organized efforts of consumers to protect themselves against the unfair practices of businessmen is called",
+    "options": [
+      "strike",
+      "consumerism",
+      "amalgamation",
+      "propaganda"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "2ce20ae1-f5f4-4d5b-8549-2dc030068396",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "marketing-and-advertising",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is the most suitable means of \ttransporting bulky goods from Lagos to Kaduna? By",
+    "options": [
+      "Train",
+      "Airplane",
+      "Ship",
+      "Lorry"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "b9634990-8165-4657-880e-04a58b0e116e",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "human-geography",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is the quickest and accurate means of communication?",
+    "options": [
+      "Telegram",
+      "Express mail",
+      "Courier services",
+      "Telex"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "4b10da17-3090-4571-b449-485c6abb3dcd",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "transport-and-communications",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is the safest means of sending a postal order from Lagos to a friend in Jos?",
+    "options": [
+      "Special delivery",
+      "Recorded delivery",
+      "Registered letter",
+      "First class mail"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "fa55205a-50b1-487a-a09c-69629d8e5599",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "transport-and-communications",
+    "imageUrl": null
+  },
+  {
+    "question": "One of the objectives of the indigenization programme of the Federal Government of Nigeria is to",
+    "options": [
+      "encourage the use of local raw materials",
+      "expel all foreigners from Nigeria",
+      "make Nigerian businessmen very rich",
+      "maximize local retention of profits"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "e6576711-cae1-44e3-b8cf-c5597814ced2",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "development-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "The law which stipulates that labels should give an accurate account of a product is the",
+    "options": [
+      "price control act",
+      "consumer credit act",
+      "trade description act",
+      "hire purchase act"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "33199e0c-894f-4f35-a429-b7c1b35b8566",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "business-law-and-environment",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is not an essential of a contract?",
+    "options": [
+      "Offer and acceptance",
+      "Intention to create legal relations",
+      "All contracts written out",
+      "Legality of object"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "6f1cb971-2ac9-42ec-acb5-55264592ba11",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "political-concepts",
+    "imageUrl": null
+  },
+  {
+    "question": "One advantage of personal selling is",
+    "options": [
+      "low cost",
+      "immediate feedback",
+      "the appeal to many people at a time",
+      "self service"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "5c8a5a20-67d1-4b85-93d6-87411235fbbc",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "microeconomics",
+    "imageUrl": null
+  },
+  {
+    "question": "Charges paid by a ship for staying at a port beyond agreed sailing time is called",
+    "options": [
+      "profit",
+      "interest",
+      "holding",
+      "demurrage"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "d075bcb5-9990-422a-96a0-85d3d0be58cc",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "transport-and-communications",
+    "imageUrl": null
+  },
+  {
+    "question": "Entrepot Trade refers to",
+    "options": [
+      "importing for domestic consumption",
+      "importing for industrial use",
+      "importing for government concerns",
+      "importing for re-export"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "bab9cb5f-5a1d-465a-9b51-1c2233087f96",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "international-trade",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following could account for a favourable balance of payment?",
+    "options": [
+      "High capital repayments",
+      "high debt service repayment",
+      "higher imports than exports",
+      "Higher exports than imports"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "1418a02c-ced4-4917-954b-815fbf6086f4",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "trade",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is not part of the facilities provided by the Nigerian Ports Authority?",
+    "options": [
+      "Dredging",
+      "Warehousing",
+      "Collection of customs duties",
+      "Loading and off-loading of cargoes"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "805d48f0-7542-48db-9d9b-db416ce07632",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "international-trade",
+    "imageUrl": null
+  },
+  {
+    "question": "The main purpose of branding is to",
+    "options": [
+      "increase the quantity of goods demanded",
+      "differentiate goods from other similar goods made by other producers",
+      "increase the selling price of goods",
+      "enhance turnover of goods"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "ee2dbe98-e99f-41c7-89e4-3c4105173869",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "marketing-and-advertising",
+    "imageUrl": null
+  },
+  {
+    "question": "An individual who makes the final use of goods and services provided by a firm is the",
+    "options": [
+      "manufacturer",
+      "wholesaler",
+      "consumer",
+      "retailer"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "e52e8532-03b2-44e2-b78e-fcf772791d36",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "microeconomics",
+    "imageUrl": null
+  },
+  {
+    "question": "The Organization of Petroleum Exporting Countries (OPEC) is an example of a",
+    "options": [
+      "cartel",
+      "trust",
+      "holding company",
+      "consortium"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "4c979072-3283-44bd-8a9e-6d967334e8d9",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "international-trade",
+    "imageUrl": null
+  },
+  {
+    "question": "When a business is insolvent it may result in",
+    "options": [
+      "incorporation",
+      "recuperation",
+      "liquidation",
+      "restoration"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "065f08d3-ca58-4201-ac9a-717b46d0e34e",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "In insurance the term Uberrimaefidei stands for",
+    "options": [
+      "utmost good faith",
+      "subrogation",
+      "insurable interest",
+      "indemnity against loss"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "d5283770-9d8e-4e75-b324-fcd59db5bf84",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "Fidelity guarantee is an insurance cover against loss arising from",
+    "options": [
+      "trade debts",
+      "personal accidents",
+      "dishonest staff",
+      "fire disaster"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "564313c8-d20c-4f1a-be3d-33c390fa7651",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is a type of marine insurance?",
+    "options": [
+      "Endowment",
+      "Freight",
+      "Accident",
+      "Fidelity"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "535baee0-30d3-434f-918b-f069b960cd33",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "The word Ltd written after the name of a company means that",
+    "options": [
+      "the individual member’s capital is limited",
+      "the total sum of the company’s capital is limited",
+      "members are liable to the extent of their holding",
+      "company’s location is limited"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "43931f70-0de1-4021-985f-3a361024e8d8",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "business-units",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is a public corporation? The",
+    "options": [
+      "Nigeria Breweries Limited",
+      "Nigerian Ports Authority",
+      "Lagos Chamber of Commerce",
+      "Nigerian Bottling Company"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "bb2f8ce8-66fb-457a-b306-7345e3fe7e96",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "business-units",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is not required in a Memorandum of Association? The",
+    "options": [
+      "name of the company",
+      "location of the company",
+      "names of the Board of Directors",
+      "limitation of member’s liability"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "d96e4556-0288-4982-8f59-50532eb3e9c0",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "company-accounts",
+    "imageUrl": null
+  },
+  {
+    "question": "The amount paid by the insurance company to the insured upon giving up his policy is called",
+    "options": [
+      "Surrender value",
+      "cash bonus",
+      "assured sum",
+      "dividend"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "9501d6ca-25a9-4c92-a338-132f65e2b0c0",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "The amount paid by the assured to the insurer is called",
+    "options": [
+      "interest",
+      "premium",
+      "dividend",
+      "indemnity"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "f1d212e8-00f5-4d04-aeed-0cca8d68d2ca",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "With the exception of life assurance and personal accident insurance, contracts of insurance are contracts of",
+    "options": [
+      "premium",
+      "indemnity",
+      "proximate cause",
+      "utmost good faith"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "75ec1938-9556-412f-8084-e1b4f866ead1",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "An author’s exclusive right to published and unpublished works is known as",
+    "options": [
+      "patent right",
+      "fundamental human right",
+      "copyright",
+      "authorship"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "0621191a-4f49-471b-a0f6-b4f475d86253",
+    "year": 1990,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "business-law-and-environment",
+    "imageUrl": null
+  },
+  {
+    "question": "Tourists with no fixed address in a town may receive their letters from the post office through a",
+    "options": [
+      "recorded delivery",
+      "poste restante",
+      "parcel post",
+      "postmaster."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "9fed4f3c-f63e-4cda-9e4d-db64387b52eb",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "transport-and-communications",
+    "imageUrl": null
+  },
+  {
+    "question": "The insurance principle that requires full disclosure of information on the insured is known as",
+    "options": [
+      "indemnity",
+      "uberrimaefidei",
+      "subrogation",
+      "caveat emptor."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "dd15fa46-f167-443b-b8d6-1b32a842ed96",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "Mr. Olatunde took up a fire insurance on a property valued at N 1000 and the amount insured is  N800. The property caught fire causing a loss of  N400. If the insurance was taken with the \tclause ‘with average’, what is the amount to be paid by the insurance company?",
+    "options": [
+      "N320",
+      "N420",
+      "N460",
+      "N560."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "77158705-27ad-4a3d-af3c-44c56b1ffc0c",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "The Central Bank differs from commercial banks because it",
+    "options": [
+      "renders service to customers",
+      "carries out foreign exchange transactions",
+      "issues currencies",
+      "discounts bills."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "9c6cdd23-6310-459b-bd51-b7ae8a93e6fd",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "A bank form used to transfer money from personal to creditor’s account is called",
+    "options": [
+      "debit transfer form",
+      "credit transfer form",
+      "customer transfer form",
+      "bank transfer form."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "1258a31b-5cbc-4490-a71c-c1802ee30e9c",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "The computer using linear integrated circuit technology coupled with quantification of data in terms of length and distance is known as",
+    "options": [
+      "digital computer",
+      "analogue computer",
+      "mainframe computer",
+      "hybrid computer."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "53bb960c-2693-4e59-bffe-b3e89b982b90",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "algebra-further",
+    "imageUrl": null
+  },
+  {
+    "question": "A printer that burns the print image onto the photosensitive drum is called",
+    "options": [
+      "dot matrix printer",
+      "daisy wheel printer",
+      "laser printer",
+      "thermal printer."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "1ae791fb-ffb7-4fb0-aaca-07cf705e769d",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "algebra-further",
+    "imageUrl": null
+  },
+  {
+    "question": "A console is a device used in",
+    "options": [
+      "moving an indicator on the screen",
+      "communicating between operator and programme",
+      "holding magnetic tape reel",
+      "forming characters by heating sensitive ribbon."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "0c9a0689-59e3-414d-ad03-983c9fbb40cb",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "algebra-further",
+    "imageUrl": null
+  },
+  {
+    "question": "A form of money that has gone out of use is",
+    "options": [
+      "paper money",
+      "bank money",
+      "commodity money",
+      "foreign money."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "7c7cbbdb-4d93-4133-9ccb-60fb00989869",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "finance-and-banking",
+    "imageUrl": null
+  },
+  {
+    "question": "The major condition for obtaining loan in thrift, credit and loans cooperative societies is",
+    "options": [
+      "provision of collateral security",
+      "a high level of education",
+      "possession of a large business",
+      "an approved project plan."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "2af29751-2e03-4b77-8c34-54236ea8e44a",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "The Stock Exchange helps to provide capital for industrial projects because it",
+    "options": [
+      "determines value of shares, stocks and other securities",
+      "assists government in implementing its monetary policies",
+      "assists companies to change their securities into cash",
+      "renders agency services to organizations and governments."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "23b57f74-5eeb-4a16-9916-8251bd363bc1",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "A shortcoming of the Second-tier Foreign Exchange Market in Nigeria is that it",
+    "options": [
+      "serves as a mechanism for evaluating an unrealistic exchange rate for the naira",
+      "creates unhealthy competition amongst users of foreign exchange",
+      "contributes to destabilizing national resource allocation",
+      "contributes to flooding the market with foreign essential commodities."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "4eb9f360-2fbf-42e6-93e2-c5485d30d7ae",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "foreign-trade",
+    "imageUrl": null
+  },
+  {
+    "question": "The chart above represents the",
+    "options": [
+      "product mix relationship",
+      "marketing mix relationship",
+      "promotion mix relationship",
+      "advertising mix relationship."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "4e5b2152-df0f-4ad1-9e03-c7ecc73e6fce",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "marketing-and-advertising",
+    "imageUrl": null
+  },
+  {
+    "question": "A group of specialized functions of marketing is",
+    "options": [
+      "buying, selling, storing and information",
+      "buying, selling, advertising and packaging",
+      "buying, selling, labelling and promotion",
+      "buying, selling, skimming and pricing."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "54ed62da-317c-4453-9374-cb3a347a0e16",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "marketing-and-advertising",
+    "imageUrl": null
+  },
+  {
+    "question": "The type of advertising that seeks to persuade consumers to buy a particular product is",
+    "options": [
+      "informative advertising",
+      "competitive advertising",
+      "persuasive advertising",
+      "mass and specific advertising."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "15efe8d7-54be-4055-ab5e-d972715970d2",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "microeconomics",
+    "imageUrl": null
+  },
+  {
+    "question": "The practice whereby soft drink manufacturers give away caps, bags and other items when consumers buy their product is a \t\tform of",
+    "options": [
+      "marketing strategy",
+      "publicity",
+      "advertising",
+      "sales promotion."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "6ae509f4-f0f3-4ec0-a209-1d3527768a2e",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "marketing-and-advertising",
+    "imageUrl": null
+  },
+  {
+    "question": "The most important advantage of personal selling is that it",
+    "options": [
+      "allows sellers to perceive buyers’ needs",
+      "allows sellers to sell their goods quickly",
+      "takes place easily on the highways",
+      "takes place without the permission of government."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "7c4cad22-b990-46a9-98f8-5564ae9c663b",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "marketing-and-advertising",
+    "imageUrl": null
+  },
+  {
+    "question": "The role of public relations is principally to",
+    "options": [
+      "sustain good relationship",
+      "create good image",
+      "carry out publicity",
+      "advertise a firm’s products."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "2e3e1468-0000-4f75-8305-99faa4f4b9bb",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "microeconomics",
+    "imageUrl": null
+  },
+  {
+    "question": "The basic elements of a valid contract are",
+    "options": [
+      "offer, acceptance, consideration and witness",
+      "offer, intention, acceptance and legality",
+      "offer, acceptance, intention, capacity and legality",
+      "offer, acceptance, capacity, legality and consideration."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "31ced57c-0dff-4bc8-8a6e-080a7e67a270",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "political-concepts",
+    "imageUrl": null
+  },
+  {
+    "question": "A bus driver operating between Lagos and Jos pledged the owner’s credit in Benin in order to have the engine repaired and the bill sent to the owner. This is a case of",
+    "options": [
+      "del credere agency",
+      "agency by necessity",
+      "agency by ratification",
+      "agency by estoppel."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "05b3cacc-f66c-4f5b-ae39-36eb305199c7",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "business-law-and-environment",
+    "imageUrl": null
+  },
+  {
+    "question": "After registration, a certificate of trading is usually issued to a",
+    "options": [
+      "partnership",
+      "public company",
+      "private company",
+      "sole proprietorship."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "7a2007c8-6924-4862-972b-90095a2a37bf",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "An aspect of the law which allows an exclusive right for a limited number of years is a",
+    "options": [
+      "copyright",
+      "trade mark",
+      "ratification",
+      "patent"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "c0122e3f-60e6-4a78-888c-cba56fbd5ed0",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "political-concepts",
+    "imageUrl": null
+  },
+  {
+    "question": "The first known legislation to protect consumer rights in Nigeria is the",
+    "options": [
+      "Usury Laws",
+      "Hire Purchase Act",
+      "Sale of Goods Act",
+      "Food and Drugs Act."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "49d6a929-93d8-4bb0-af54-0850b20095bd",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "business-law-and-environment",
+    "imageUrl": null
+  },
+  {
+    "question": "The main difference between nationalization and indigenization is in terms of",
+    "options": [
+      "shareholding",
+      "profit",
+      "technology",
+      "efficiency."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "9ec41bee-e3ef-4b9d-922d-e3bba326fd29",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "development-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "The primary objectives of a trade association is to",
+    "options": [
+      "undertake research work on behalf of members",
+      "establish easy link with government",
+      "exchange information and negotiate as a pressure group",
+      "operate as a group against other groups."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "0b22bb5a-7b5f-4864-b609-cbb79da7e435",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "business-units",
+    "imageUrl": null
+  },
+  {
+    "question": "A chamber of commerce is an association made up of",
+    "options": [
+      "entrepreneurs",
+      "manufacturers",
+      "merchants",
+      "importers."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "73010e22-9091-4b3a-b871-c1efe4fbf63d",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "business-units",
+    "imageUrl": null
+  },
+  {
+    "question": "The composite functions of management are",
+    "options": [
+      "planning, supervising, communicating",
+      "planning, controlling, organizing and directing",
+      "coordinating,  supervising,  staffing  and communicating",
+      "directing,  supervising, motivating and controlling."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "1ef8e8c5-9223-43b3-b4b2-fea0ce16380d",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "political-concepts",
+    "imageUrl": null
+  },
+  {
+    "question": "The three components of staffing are",
+    "options": [
+      "recruitment, selection and placement",
+      "recruitment, interview and appointment",
+      "recruitment, test and placement",
+      "recruitment, procurement and appointment"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "babe52b3-1b0f-4bab-aa6d-55177f2e6234",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "development-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "The legal aspect of business is designed to",
+    "options": [
+      "protect business organizations and consumers",
+      "safeguard consumers from undue business practices",
+      "protect infant industries from collapse",
+      "encourage free exchanges among businesses."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "9c06a01d-8b42-4543-8690-de1131212385",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "business-law-and-environment",
+    "imageUrl": null
+  },
+  {
+    "question": "In an organization, civic consideration arises from",
+    "options": [
+      "the profit derived from the environment",
+      "its operations within the environment",
+      "its social negative impacts on the community",
+      "the fact that it is registered in that locality"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "7be907d3-90c3-41a5-814a-95fea24a9a1b",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "business-law-and-environment",
+    "imageUrl": null
+  },
+  {
+    "question": "The instrument establishing the Economic Community of West African States in 1975 is",
+    "options": [
+      "a decree",
+      "an act",
+      "a treaty",
+      "constitution"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "3e65eab4-a8d9-42f4-9a10-f13cd441ab16",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "international-relations",
+    "imageUrl": null
+  },
+  {
+    "question": "One of the functions of the Niger Basin Commission is to",
+    "options": [
+      "ensure equal treatment of African nations",
+      "foster closer co-operation among West African nations",
+      "map out regulations that will guide all forms of navigation",
+      "guarantee freedom of navigation for all West African nations."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "a193b9f2-b10e-42c7-bfdf-bdad2519f0d9",
+    "year": 2000,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "international-relations",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is not a function of a retailer?",
+    "options": [
+      "Supplying goods to final consumers",
+      "Bulk breaking",
+      "Giving information to the wholesaler",
+      "Branding and packaging of goods"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "31b345b2-01e8-4b85-abe0-d40e9589df8b",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "microeconomics",
+    "imageUrl": null
+  },
+  {
+    "question": "A merchant who wishes to order goods from a foreign country sends",
+    "options": [
+      "an invoice",
+      "an indent",
+      "an advice note",
+      "a credit note"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "d5a47a08-5fc6-467a-b3bd-2ca9381522e7",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "international-trade",
+    "imageUrl": null
+  },
+  {
+    "question": "The production of goods in anticipation of demand is \tpossible because of the existence of",
+    "options": [
+      "Packaging",
+      "advertising",
+      "warehousing",
+      "branding"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "7b8a5325-381e-4875-896e-6b67f457bc37",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "transport-and-communications",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is sent in reply to a letter of enquiry?",
+    "options": [
+      "Quotation",
+      "Order",
+      "Consumer invoice",
+      "Advice note"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "0e929ede-05b5-4d2e-b8ab-6ba364049308",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "The abbreviated phrase E & OE is usually printed on",
+    "options": [
+      "an invoice",
+      "a cheque",
+      "a delivery note",
+      "a debit note"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "6e64aaf1-03a0-4abd-ada0-4c7c9f7a1a8c",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following refers to a price reduction based on the size of order?",
+    "options": [
+      "Cash discount",
+      "Trade discount",
+      "Seasonal discount",
+      "Cash on delivery"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "a4da5dd2-711f-472e-866c-a5fefb8af2a7",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "marketing-and-advertising",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is not a means of payment in foreign trade?",
+    "options": [
+      "Telegraphic money order",
+      "Specially crossed cheque",
+      "Letters of credit",
+      "Debit transfer"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "392a6d22-70e9-4e8d-b906-47831ed2b24b",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "international-trade",
+    "imageUrl": null
+  },
+  {
+    "question": "A bill of exchange on maturity is allowed",
+    "options": [
+      "seven days of grace",
+      "five days of grace",
+      "four days of grace",
+      "three days of grace"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "16a420c8-0e0a-4dc0-ba3a-690acb600964",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is not a financial institution?",
+    "options": [
+      "Commodity Board",
+      "Insurance company",
+      "Clearing house",
+      "Stock exchange"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "d8cdfd39-6fe5-4887-ad59-f41b716501c1",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "When a customer writes a cheque in his own name and withdraws cash with it from his account he is both the",
+    "options": [
+      "drawee and the payee",
+      "drawer and the payer",
+      "drawee and the drawer",
+      "drawer and the payee"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "f661c2bc-b101-4699-8930-6fd311818448",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "finance-and-banking",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is a means of payment through the post office?",
+    "options": [
+      "Standing Order",
+      "Promissory note",
+      "Money order",
+      "Telegraphic transfer"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "2666bdd5-ee7c-4ea5-92c1-3efda5c947ca",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "transport-and-communications",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following encourages people to save towards owning a house?",
+    "options": [
+      "Merchant bank",
+      "Development bank",
+      "Mortgage bank",
+      "Commercial bank"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "6b138a36-4424-4064-97d7-dc18c3c37b23",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following services is not rendered by commercial banks?",
+    "options": [
+      "Business advice",
+      "Currency notes issue",
+      "Accepting deposits",
+      "Credit transfer"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "1ddff19b-008c-4aff-a20a-71bbb4f8165c",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "A retirement insurance policy which enables the assured to receive income for a specific period is",
+    "options": [
+      "annuity",
+      "endowment",
+      "whole life",
+      "fidelity guarantee"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "92501e66-df7f-409c-93f0-333d287785da",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "A house worth  N50.000 was insured against fire for  N30,000. Fire destroyed and caused damages worth N20.000 on the house. Under which insurance principle will the owner be entitled to a compensation of  N20,000?",
+    "options": [
+      "Contribution",
+      "Subrogation",
+      "Indemnity",
+      "Uberrimaefidei"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "deead210-f784-411a-b9dd-06230b534aa6",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "When an insurance company indemnifies the insured and takes over his rights, this is known as",
+    "options": [
+      "abandonment",
+      "subrogation",
+      "proximate cause",
+      "contribution"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "8b9f2cb7-f91b-4c2a-8e07-708e46b60090",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "In Public Limited Liability Companies, equities are referred to as",
+    "options": [
+      "preference shares",
+      "authorized capital",
+      "ordinary shares",
+      "called-up capital"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "6b45e5cc-95d1-431b-9b5d-06d9d97fe7a4",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "company-accounts",
+    "imageUrl": null
+  },
+  {
+    "question": "The method of sending messages by the teleprinter is",
+    "options": [
+      "telephone",
+      "cablegram",
+      "telex",
+      "railex"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "eef1ad6d-c9e1-4d28-b636-2f16e691f8e9",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "international-trade",
+    "imageUrl": null
+  },
+  {
+    "question": "The information on terms of carriage of mails is found in",
+    "options": [
+      "business journal",
+      "post office guide",
+      "trade directory",
+      "service manual"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "56339a01-e5bd-453e-b3e4-f64e3f652417",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "transport-and-communications",
+    "imageUrl": null
+  },
+  {
+    "question": "Rail transport is less flexible than road transport because",
+    "options": [
+      "rail lines run between specific terminals",
+      "train is slow over long distances",
+      "only bulky goods are carried by rail",
+      "road transport is suitable for short distances"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "8f297173-652e-45bb-920e-1a48eea95204",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "transport-and-communications",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is used for moving only goods from one seaport to another?",
+    "options": [
+      "Ocean liner",
+      "Cargo liner",
+      "Ferry",
+      "Coaster"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "4de7f5e7-b60d-4ce4-9cd5-845de43121ba",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "international-trade",
+    "imageUrl": null
+  },
+  {
+    "question": "The marketing activity that stimulates immediate demand for a product is",
+    "options": [
+      "sales promotion",
+      "publicity",
+      "consumer relations",
+      "personal selling"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "77c56c88-ea87-478a-b2fb-6d580fa61364",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "microeconomics",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of these is not a basic marketing function?",
+    "options": [
+      "Exchange",
+      "Production",
+      "Facilitation",
+      "Information"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "6b6c4241-1c3f-40a6-9570-9efd3b515a22",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "marketing-and-advertising",
+    "imageUrl": null
+  },
+  {
+    "question": "Branding is a tool for",
+    "options": [
+      "competitive advertising",
+      "consumerism",
+      "marketing research",
+      "pricing policy"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "3b85895c-6f87-41ad-a1ce-5fe58a5d78dc",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "marketing-and-advertising",
+    "imageUrl": null
+  },
+  {
+    "question": "Firms wishing to defend established products as well as launch new ones will make use of",
+    "options": [
+      "franchising",
+      "product differentiation",
+      "branding",
+      "advertising"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "99ae273d-ef63-4238-844e-f59d11a96d84",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "microeconomics",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is a method of sales promotion?",
+    "options": [
+      "Radio giggles",
+      "Poster display",
+      "Trade fair",
+      "Television broadcast"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "e2d259ca-392b-4d40-afd5-2d07044fda91",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "marketing-and-advertising",
+    "imageUrl": null
+  },
+  {
+    "question": "The deliberate and sustained efforts to maintain a good image of a company is known as",
+    "options": [
+      "personal relations",
+      "public relations",
+      "professional relations",
+      "industrial relations"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "a0631d37-37df-4b50-89b5-141295b3aabb",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "marketing-and-advertising",
+    "imageUrl": null
+  },
+  {
+    "question": "A contract of sale where ownership passes to the buyer on the payment of the first instalment is known as",
+    "options": [
+      "hire purchase",
+      "lease",
+      "cash on delivery",
+      "credit sale"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "93de13bd-ce7e-4a27-995c-652abecb3cd7",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "business-law-and-environment",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following agents guarantees payment transactions entered into on behalf of the principal?",
+    "options": [
+      "Auctioneer",
+      "Factor",
+      "Broker",
+      "Del credere"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "d598d273-fa9b-4926-9c38-054a36374188",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is not a means of consumer protection?",
+    "options": [
+      "Price control",
+      "Sale of Goods Act",
+      "Trade Description Act",
+      "Tax laws"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "252414b6-84a2-480c-a04d-1b4eed007814",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "business-law-and-environment",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is a basic requirement for a valid contract?",
+    "options": [
+      "Representation",
+      "Consideration",
+      "Interest",
+      "Performance"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "8b698dc9-a132-40e7-878b-08f584cbcddb",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "A counter-offer in a contract is regarded as",
+    "options": [
+      "an acceptance",
+      "an invitation to treat",
+      "a rejection",
+      "a consideration"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "8d0835cb-dcb3-4396-9b64-00d242c88fc0",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "political-concepts",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is not a right of the consumer?",
+    "options": [
+      "Safety",
+      "Choice",
+      "Discount",
+      "Value"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "44a88a80-98d2-4052-a88b-1e6b4862382b",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "marketing-and-advertising",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is an agreement to transport goods but not a document of title?",
+    "options": [
+      "Air-waybill",
+      "Bill of lading",
+      "Charter party",
+      "Freight note"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "cf5b5984-4ca8-4dd1-a12c-9af2e8929eef",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "transport-and-communications",
+    "imageUrl": null
+  },
+  {
+    "question": "In which of the following classes of occupation would you place a doctor?",
+    "options": [
+      "Extractive",
+      "Commercial",
+      "Direct services",
+      "Indirect services"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "96b9ea5a-cc3d-4733-adfd-10ee236529fc",
+    "year": 2000,
+    "examType": "waec",
+    "subject": "commerce",
+    "topic": "business-law-and-environment",
+    "imageUrl": null
+  },
+  {
+    "question": "The balance of payments of countries is",
+    "options": [
+      "a record of imports and exports",
+      "a systematic record of transactions among countries at a given time",
+      "the current and the capital accounts and their payments",
+      "the trade relationships and payments among nations."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "c62ff6de-46a5-4db9-90d0-a7d97c0b38e2",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "trade",
+    "imageUrl": null
+  },
+  {
+    "question": "The major procedures in the purchase and sale of goods are enquiry",
+    "options": [
+      "quotation, order and invoice",
+      "placement, order and invoice",
+      "bargain, order and invoice",
+      "order, sale and invoice."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "0a23cf38-8092-4dbf-9c6d-9b967542898f",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "The trade discount receivable by Mr. Bacus is",
+    "options": [
+      "N= 4,500",
+      "N= 7,500",
+      "N= 10,500",
+      "N= 12,000."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "2b7d328a-a721-4981-abff-7102100df2b4",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "If  Mr. Bacus fulfils his promise, he will be entitled to a cash discount of",
+    "options": [
+      "N= 2,760",
+      "N= 3,000",
+      "N= 6,500",
+      "N= 9,500."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "44dc8462-a175-4400-9261-fbcfa0c2c7f8",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "Bank Giro is a method of settling debt from a",
+    "options": [
+      "customer to a bank",
+      "bank to a customer",
+      "customer to another",
+      "bank to another."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "69c3d605-6b48-4046-87b4-8f013e7f2718",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "Warehousing is a productive function because it increases the",
+    "options": [
+      "quantity of goods",
+      "utility of goods",
+      "quality of goods",
+      "price of goods."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "edaa702c-f030-4fb0-9eeb-8729fad4beaa",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "transport-and-communications",
+    "imageUrl": null
+  },
+  {
+    "question": "A factor necessary for siting a warehouse is nearness to",
+    "options": [
+      "raw materials",
+      "labour",
+      "capital",
+      "consumers."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "5f55f87c-dbc1-466b-a807-deeff2ec1a0a",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "human-geography",
+    "imageUrl": null
+  },
+  {
+    "question": "Pooling of risk in insurance means that",
+    "options": [
+      "compensations are paid out of a common fund",
+      "two people can pool their risks to be insured",
+      "two insurance companies can buy two policies",
+      "insurance companies should encourage taking risks"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "c585e99a-c08b-40f1-9be7-16a582db16ae",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "insurance-principles",
+    "imageUrl": null
+  },
+  {
+    "question": "The indemnification of Ama by his insurance company after a fire disaster means that he",
+    "options": [
+      "has been guaranteed by the insurance company",
+      "will be cleared of any fault by the insurance company",
+      "has been covered by the insurance company",
+      "will be covered to the limit of the amount in the policy."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "b0549273-bceb-4c9d-84ec-1447380d5987",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "The major difference between insurance and assurance is that while insurance",
+    "options": [
+      "takes care of uncertainty, assurance takes care of risks",
+      "takes care of risks, assurance takes care  uncertainty",
+      "hinges on probabilities, assurance is based on possibilities",
+      "is about indemnity assurance is about life in the future."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "db48b1e2-cb95-4055-ae9c-0715be0aa8c9",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "insurance-principles",
+    "imageUrl": null
+  },
+  {
+    "question": "A documentary bill will normally be accompanied by",
+    "options": [
+      "sales invoice, bill of lading and insurance certificate",
+      "clean bill, bill of lading and insurance certificate",
+      "bill of lading, consular invoice and insurance certificate",
+      "consular invoice, FOB certificate and bill of  lading."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "96395fc7-fc54-44dc-abdd-2f5a28ee61f4",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "international-trade",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following best describes the classification of computers?",
+    "options": [
+      "Mini-computer, speed and size",
+      "Micro-computer, cost and abilities",
+      "Mini-computer, micro-computer and work station",
+      "Mini-computer, hybrid and digit"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "9f271d77-0531-4e30-8f3d-f2f7605a4b10",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "business-law-and-environment",
+    "imageUrl": null
+  },
+  {
+    "question": "The temporary working area of the central processing unit is called the",
+    "options": [
+      "C-D ROM",
+      "C-D RAM",
+      "ROM",
+      "RAM."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "b5c97ef8-a6f6-4d63-aff0-ff5fcd524c79",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "finance-and-banking",
+    "imageUrl": null
+  },
+  {
+    "question": "The significance of money to modern economic systems is that it",
+    "options": [
+      "is used as a means payment",
+      "promotes specialization and exchange",
+      "measures value and promotes exchange",
+      "causes inflation and deflation in the economy"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "ff8ba285-e491-4b77-aa5a-159e0b3b92cd",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "finance-and-banking",
+    "imageUrl": null
+  },
+  {
+    "question": "One major characteristic of credit unions and thrift societies is that",
+    "options": [
+      "the legal processes involved in their formation are rigid",
+      "membership compulsory to people in the same line of  business",
+      "the contribution of every member depends the member’s ability",
+      "a minimum of ten people in the same line of business can form the union"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "b8c3698a-da59-4e41-8ce3-b47b693d3c4d",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "The Nigerian Stock Exchange publishes a daily official list that gives full information on the",
+    "options": [
+      "method of transactions agreed to by members",
+      "number of participating members in a day",
+      "changes in the prices and earnings of security",
+      "changes in the official rules set by the man"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "388177ac-4b8f-40ec-aa4a-ac2720db32f6",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "The main factors that determine the value stock on the Stock Exchange are dividend an",
+    "options": [
+      "the psychology of the market",
+      "capital gain",
+      "capital appreciation",
+      "warrant payment"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "88d97c7a-2869-4d04-bd2c-b7bedb0ce8c2",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "One of the main objectives of the Second- tier Securities Market in Nigeria is to",
+    "options": [
+      "achieve a realistic exchange rate for the naira",
+      "eliminate currency  dealings in the black market",
+      "assist companies to raise capital",
+      "attract investment flow."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "ea2d1c1f-002e-47fb-af3a-f6c25077386b",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "finance-and-banking",
+    "imageUrl": null
+  },
+  {
+    "question": "The activities aimed at finding out customers’ needs and satisfaction can be described as",
+    "options": [
+      "socio-marketing",
+      "macro-marketing",
+      "micro-marketing",
+      "conceptual marketing."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "0e181c44-40a3-46e5-8b2d-ea77b69e01c4",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "marketing-and-advertising",
+    "imageUrl": null
+  },
+  {
+    "question": "The most effective type of advertising for branded products is",
+    "options": [
+      "direct advertising",
+      "indirect advertising",
+      "informative advertising",
+      "competitive advertising."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "3b7a6f0c-36e6-4c40-ba79-2c80b62380dc",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "marketing-and-advertising",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of these companies are more engaged in public relations activities?",
+    "options": [
+      "I and II",
+      "I and III",
+      "II and IV",
+      "Ill and IV."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "7f0867d7-ecbf-4b38-8533-f363c0d05295",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "marketing-and-advertising",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of these companies offers after-sales services?",
+    "options": [
+      "IV",
+      "Ill",
+      "II",
+      "I"
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "e1e47167-1c00-4f73-b274-e51715734f29",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "microeconomics",
+    "imageUrl": null
+  },
+  {
+    "question": "Who are the parties to the contract of renting the room?",
+    "options": [
+      "Musa and Jacob",
+      "Musa and Audu",
+      "Adamu and Musa",
+      "Audu and Jocob."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "ff00f19a-984c-409b-a37d-74d4bf1c5502",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "political-concepts",
+    "imageUrl": null
+  },
+  {
+    "question": "Who is the offeree in this contract?",
+    "options": [
+      "Musa",
+      "Audu",
+      "Adamu",
+      "Jacob."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "bd3520fa-1761-4a65-8548-1eade5c8a392",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "business-law-and-environment",
+    "imageUrl": null
+  },
+  {
+    "question": "The maximum number of shareholders in a public liability company is",
+    "options": [
+      "twenty",
+      "fifty",
+      "one hundred",
+      "unlimited."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "ddab2a41-5d4e-4a3a-930d-1d0fb452e1e2",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "company-accounts",
+    "imageUrl": null
+  },
+  {
+    "question": "One way by which government reduces the repatriation of capital   is through",
+    "options": [
+      "nationalization",
+      "divestiture",
+      "indigenization",
+      "naturalization."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "35fb4e25-8d35-4011-8ef8-41df7e38888f",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "development-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "One of the major functions of a chamber of commerce is to",
+    "options": [
+      "promote and protect trade, industry and agriculture",
+      "advise members on regulations of other countries",
+      "settle disputes that arise out of trade",
+      "publish books and periodicals desired by members."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "44732e55-e6a5-46a9-9824-babb86fb0368",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "business-law-and-environment",
+    "imageUrl": null
+  },
+  {
+    "question": "Departmentalization is an aspect of",
+    "options": [
+      "planning",
+      "organizing",
+      "directing",
+      "controlling."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "1874c4df-cc6a-466a-892a-38b0e6e55865",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "business-law-and-environment",
+    "imageUrl": null
+  },
+  {
+    "question": "A functional organizational structure is where",
+    "options": [
+      "staff performing the same functions are grouped together",
+      "departments performing similar functions are grouped together",
+      "activities of similar nature are-grouped together",
+      "staff performing similar functions are grouped together."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "cf432128-44e6-490f-ba78-89655dc29e18",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "microeconomics",
+    "imageUrl": null
+  },
+  {
+    "question": "In the line type of organizational structure",
+    "options": [
+      "the lines of authority are vertical",
+      "there is the application of division of labour",
+      "specialization is carried to a maximum degree",
+      "the lines of authority are horizontal."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "3ea5dc78-7d05-46d4-9a6c-99e5c98712a6",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "microeconomics",
+    "imageUrl": null
+  },
+  {
+    "question": "Proper disposal of waste by business firms is one way of discharging their",
+    "options": [
+      "responsibility to government",
+      "environmental responsibility",
+      "community responsibility",
+      "responsibility to customers."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "d98a917f-8703-41d1-8bba-f43579a8a83e",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "business-law-and-environment",
+    "imageUrl": null
+  },
+  {
+    "question": "One of the obstacles  to achieving the objectives of ECOWAS is",
+    "options": [
+      "lack of a common currency",
+      "colonial linkages",
+      "sovereignty of states",
+      "language differences."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "03399384-3626-466f-8b58-581bd449f414",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "international-relations",
+    "imageUrl": null
+  },
+  {
+    "question": "One of the main objectives of establishing the Niger River Basin Commission was to",
+    "options": [
+      "embark on a comprehensive survey of the available water resources",
+      "carry out research for the development of fresh water fisheries",
+      "develop infrastructure to facilitate economic activities",
+      "promote trade among member-states to improve standards of living."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "f785d45d-9f4f-4835-994a-798bc320c5ae",
+    "year": 2001,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "international-trade",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of these insurance principles requires a close connection between the actual loss suffered and the risk insured",
+    "options": [
+      "Indemnity",
+      "Proximate cause",
+      "Contribution",
+      "Subrogation."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "4dcef518-b518-4465-8dda-d43184fc860c",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "The unit through which results of a processed data are displayed is the",
+    "options": [
+      "logic unit",
+      "display unit",
+      "control unit",
+      "output unit."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "ceb51d6b-670b-4b17-a02e-e9d6c10596b4",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "business-law-and-environment",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is used to inform the addressee that a registered parcel is ready for collection?",
+    "options": [
+      "Express label",
+      "Counterfoil",
+      "Telegram",
+      "Slip."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "3b9615dd-8a66-4964-a61d-a2cc1cde1e4f",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "transport-and-communications",
+    "imageUrl": null
+  },
+  {
+    "question": "The type of computer commonly found in offices is",
+    "options": [
+      "laptop",
+      "desktop",
+      "the hybrid computer",
+      "the mainframe computer."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "a1fc01e9-c137-42d8-8fdd-57456bc2eff3",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "nigerian-government",
+    "imageUrl": null
+  },
+  {
+    "question": "The mode of transporting crude oil to the ports for export purposes is by",
+    "options": [
+      "tanker",
+      "rail",
+      "road",
+      "pipeline."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "d27c8c86-9f9a-4921-bdd5-279a4f42309d",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "transport-and-communications",
+    "imageUrl": null
+  },
+  {
+    "question": "The temporary insurance certificate issued to the insured before drawing up a policy is a",
+    "options": [
+      "cover  note",
+      "testimonial",
+      "time policy",
+      "proposal  form."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "f3198426-4756-4c0c-ab25-5ff55f0797fd",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "The bulls and bears in the Stock Exchange market help to minimize",
+    "options": [
+      "the number of shares and bonds sold",
+      "price increases of securities",
+      "fluctuations in the prices of securities",
+      "the elasticity of the prices of securities."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "d0b6894a-d00d-4ef5-bbed-8c1517f7282b",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "Debentures differ from shares in that",
+    "options": [
+      "they are secured on the company’s assets",
+      "ownership is open to the public",
+      "they form part of the capital of the business",
+      "rewards are usually paid out of profits."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "98af4d2e-ab46-4b33-9dc5-be73a77fcb67",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "company-accounts",
+    "imageUrl": null
+  },
+  {
+    "question": "The Stock Exchange is a market where",
+    "options": [
+      "long-term securities are sold",
+      "all types of securities are sold",
+      "short-term securities are sold",
+      "medium-term securities are sold."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "5f950452-eb53-464a-a8eb-1eed8c625d1a",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "A retail cooperative society aims at",
+    "options": [
+      "hoarding manufactured goods",
+      "cutting off the profit of middlemen",
+      "lending money to members at low interest rates",
+      "encouraging members to save money."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "578e60f9-6e7e-4ff7-ae42-71b42129b876",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "business-units",
+    "imageUrl": null
+  },
+  {
+    "question": "A bill of exchange already accepted can be discounted by the holder in",
+    "options": [
+      "the central bank",
+      "at least two banks",
+      "his bank",
+      "any bank."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "0cd94c16-798a-4092-8348-d86e6d0d7fbb",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "The document issued by the seller which gives details of the goods he sells is known as",
+    "options": [
+      "catalogue",
+      "tender",
+      "price list",
+      "invoice"
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "d1f87e82-2857-400f-9530-18f18e4f6bf2",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "Given:  I.Retail; II.Export; III.Transport; IV.Import; V.Insurance; VI.Banking and finance; VII. Wholesale; VIII. Communication. Which of the above are aids to trade?",
+    "options": [
+      "I, II,  III and VIII",
+      "III, V, VI and VIII",
+      "I, II, III and VI",
+      "II, V, VI and VII"
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "9e6f110a-4de7-46a8-9b32-1b5329d596ee",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "transport-and-communications",
+    "imageUrl": null
+  },
+  {
+    "question": "The organizational structure that relates the positions of specialists to the line managers is called",
+    "options": [
+      "line structure",
+      "staff structure",
+      "line and staff structure",
+      "functional structure."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "68cd1781-92a6-4652-b833-c333d3cd5dd2",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "nigerian-government",
+    "imageUrl": null
+  },
+  {
+    "question": "A wholesaler who possesses the tittle to the goods he sells is known as",
+    "options": [
+      "a merchant wholesaler",
+      "a multiple wholesaler",
+      "a general wholesaler",
+      "an agent wholesaler."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "e1ea6a20-51a3-4f65-8cc2-0d9a4f5fe79a",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "trade",
+    "imageUrl": null
+  },
+  {
+    "question": "An important principle of a good organizational structure is",
+    "options": [
+      "ideal standard",
+      "span of control",
+      "clarity of mission",
+      "adequacy of resources."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "902dff00-87cb-437a-96c2-3a0ae5878a47",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "development-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "A company that is registered with the Corporate Affairs Commission only without being enlisted on the Stock Exchange is a",
+    "options": [
+      "public liability company",
+      "joint venture company",
+      "limited company",
+      "registered company."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "dbfb3a60-23cf-4c68-8425-28a18997e94e",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "nigerian-government",
+    "imageUrl": null
+  },
+  {
+    "question": "A contract for the sale of goods involves the",
+    "options": [
+      "producer, seller and the buyer of goods",
+      "offering of goods to customers",
+      "transfer of the title to goods for money",
+      "exchange of goods."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "2bb57647-4bc1-4a78-8806-d2b227b73dee",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "business-law-and-environment",
+    "imageUrl": null
+  },
+  {
+    "question": "The total of the share capital which a company would be allowed to issue is known as",
+    "options": [
+      "called-up capital",
+      "paid-up capital",
+      "nominal capital",
+      "issued  capital."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "656bbaf1-3af6-45e2-b027-72f32836e2de",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "company-accounts",
+    "imageUrl": null
+  },
+  {
+    "question": "The process of mobilizing, engaging  and maintaining workers to work for an organization is referred to as",
+    "options": [
+      "staffing",
+      "selection",
+      "recruitment",
+      "employment."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "d6a96cb2-4999-438f-938c-d87f4fb1afaa",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "business-units",
+    "imageUrl": null
+  },
+  {
+    "question": "Recognized members of the Stock Exchange who buy and sell securities on their own behalf are known as",
+    "options": [
+      "bolls",
+      "jobbers",
+      "brokers",
+      "stags."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "a8a50361-89e2-41c5-a49e-b2f9a1cae2b1",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following involves foreign trade?",
+    "options": [
+      "Supermarkets",
+      "Chain stores",
+      "Departmental stores",
+      "Commodity markets."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "bbd52835-020a-4050-9bb0-8073849ede83",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "international-trade",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is a function of employers’ association?",
+    "options": [
+      "Undertaking research on behalf of employees",
+      "Promotion of thrift in workers",
+      "Promotion of workers’ welfare",
+      "Dissemination of information through sponsored journals."
+    ],
+    "answer": "C",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "bdc2d0b2-7feb-48da-a522-1260c3577fa5",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "business-law-and-environment",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following industries is normally located near the \tsource of its raw materials?",
+    "options": [
+      "Footwear industry",
+      "Cement industry",
+      "Textile  industry",
+      "Automobile assembly."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "eca83b95-e025-4f11-8ba1-af6343aaee47",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "transport-and-communications",
+    "imageUrl": null
+  },
+  {
+    "question": "One of the most important function of marketing is",
+    "options": [
+      "encouraging research activities to meet needs",
+      "creating classes of merchants among businessmen",
+      "the extension of markets for businesses",
+      "providing finances to businesses"
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "d96cd593-7c90-4a6e-8492-a01682c246b5",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "marketing-and-advertising",
+    "imageUrl": null
+  },
+  {
+    "question": "Securities on which the buyers are not issued with certificates are called",
+    "options": [
+      "authorized securities",
+      "inscribed securities",
+      "bearer securities",
+      "registered securities."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "5277ac96-914f-49b4-946a-501962f126fa",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "In product pricing, which of these elements needs more consideration than others?",
+    "options": [
+      "the demand for the product",
+      "the demography of the buyers of the product",
+      "the economic conditions in the market",
+      "the cost of producing the product."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "2b62f4ed-886f-4717-9d9a-9d8a6f8ea38b",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "marketing-and-advertising",
+    "imageUrl": null
+  },
+  {
+    "question": "The principal objectives of the Central Bank of Nigeria can be classified broadly into",
+    "options": [
+      "bankers’ bank, lender of last resort and issuance of currency",
+      "service, currency management and financial intermediation",
+      "banking services, foreign exchange operations and open",
+      "markets operations service, monetary policy and developmental functions."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "f1075fab-ac51-4120-a0ed-c54177d91a04",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "finance-and-banking",
+    "imageUrl": null
+  },
+  {
+    "question": "The letters E and OE stand for",
+    "options": [
+      "errors of exception",
+      "errors  and omissions expected",
+      "estimated and order error",
+      "end of error."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "9d4c7ed1-910d-47e6-bf4f-aa597140d4cc",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "business-law-and-environment",
+    "imageUrl": null
+  },
+  {
+    "question": "An important issue for consideration in the product element of the marketing mix is the",
+    "options": [
+      "adequate promotion of the product",
+      "channel of distribution of the product",
+      "price of the product",
+      "planning and development of the product."
+    ],
+    "answer": "D",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "26107b3f-cd2a-4a58-8c40-07bdea1168ac",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "microeconomics",
+    "imageUrl": null
+  },
+  {
+    "question": "group of companies is a collection of",
+    "options": [
+      "subsidiaries and their holding company",
+      "firms",
+      "associates and their holding company",
+      "industries."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "445b4631-9df3-488b-b95b-0db8fcfd2421",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following is an example of trade associations?",
+    "options": [
+      "European Union",
+      "National Marketing Board",
+      "Organization of African Unity",
+      "National Farmers’ Council."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "1fb67b81-54b3-4464-a488-400487a806c8",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "business-units",
+    "imageUrl": null
+  },
+  {
+    "question": "Which of the following determines the quality of goods that a retailer sells",
+    "options": [
+      "The mode of contract of sales",
+      "The type of manufacturer",
+      "The regulations regarding sales in the area",
+      "The location of his shop."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "7789988f-75ee-48ff-8062-ad88577965a1",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "microeconomics",
+    "imageUrl": null
+  },
+  {
+    "question": "An advantage of hire purchase to the consumer is the",
+    "options": [
+      "economies of scale in production",
+      "possession of goods before payment",
+      "increase in turnover and profits",
+      "low interest rate chargeable."
+    ],
+    "answer": "B",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "6ccd91d5-acc8-47f0-a833-c88464522309",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "financial-economics",
+    "imageUrl": null
+  },
+  {
+    "question": "The founders’ shares are usually referred to as deferred shares because the holders",
+    "options": [
+      "are entitled to cumulative dividends",
+      "receive their dividends after other shareholders",
+      "receive   their   dividends   before   other shareholders",
+      "are not entitled to any dividends."
+    ],
+    "answer": "A",
+    "source": "StarHub",
+    "sourceTitle": "StarHub ALOC Questions",
+    "sourceId": "166f002d-6908-4b2b-b1e1-6730f78cacdd",
+    "year": 2002,
+    "examType": "jamb",
+    "subject": "commerce",
+    "topic": "company-accounts",
+    "imageUrl": null
+  }
+]
