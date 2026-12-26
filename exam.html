@@ -100,27 +100,27 @@ QUESTION BANK
 */
 const subjectFileMap = {
     "Mathematics":
-        "01_Mathematics_Module_1-3.json",
+        "01_Mathematics_Weekly_StarHub_Combined.json",
     "Physics":
-        "02_Physics_Module_1-3.json",
+        "02_Physics_Weekly_StarHub_Combined.json",
     "Chemistry":
-        "03_Chemistry_Module_1-3.json",
+        "03_Chemistry_Weekly_StarHub_Combined.json",
     "Biology":
-        "04_Biology_Module_1-3.json",
+        "04_Biology_Weekly_StarHub_Combined.json",
     "Commerce":
-        "05_Commerce_Module_1-3.json",
+        "05_Commerce_Weekly_StarHub_Combined.json",
     "Financial Accounting":
-        "06_Financial_Accounting_Module_1-3.json",
+        "06_Financial_Accounting_Weekly_StarHub_Combined.json",
     "Literature in English":
-        "07_Literature_in_English_Module_1-3.json",
+        "07_Literature_in_English_Weekly_StarHub_Combined.json",
     "Government":
-        "08_Government_Module_1-3.json",
+        "08_Government_Weekly_StarHub_Combined.json",
     "Christian Religious Knowledge":
-        "09_Crk_Module_1-3.json",
+        "09_Crk_Weekly_StarHub_Combined.json",
     "Economics":
-        "10_Economics_Module_1-3.json",
+        "10_Economics_Weekly_StarHub_Combined.json",
     "Civic Education":
-        "11_Civic_Education_Module_1-3.json",
+        "11_Civic_Education_Weekly_StarHub_Combined.json",
     "Use of English":
         "12_Use_of_English_Weekly_StarHub_Combined.json"
 };
@@ -1306,6 +1306,24 @@ function renderQuestion() {
 
     questionText.innerHTML =
         question.question || "";
+
+
+    /* Display original publisher question illustrations when supplied. */
+    if (
+        typeof question.imageUrl === "string" &&
+        /^https?:\\/\\//i.test(question.imageUrl)
+    ) {
+        const questionImage =
+            document.createElement("img");
+
+        questionImage.src = question.imageUrl;
+        questionImage.alt = "Question illustration";
+        questionImage.loading = "lazy";
+        questionImage.style.cssText =
+            "display:block;max-width:100%;max-height:360px;object-fit:contain;margin:16px auto;border-radius:8px;";
+
+        questionText.appendChild(questionImage);
+    }
 
 
     optionsContainer.innerHTML =
