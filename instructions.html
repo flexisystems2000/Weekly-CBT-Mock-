@@ -140,14 +140,14 @@ button:hover{background:#1b6e1b;}
     <p><b>Candidate:</b> <span id="candidateName"></span></p>
     <p><b>Exam:</b> JAMB Weekly CBT Mock</p>
     <p><b>Questions:</b> 60 (15 per subject)</p>
-    <p><b>Time Allowed:</b> 10 Minutes</p>
+    <p><b>Time Allowed:</b> 30 Minutes</p>
 
     <div id="subjectsBox" class="subject-list"></div>
 </div>
 
 <ul class="rules-list">
 <li>There are <b>60 questions</b> across your four selected subjects.</li>
-<li>The countdown timer is locked at exactly <b>10 minutes</b>.</li>
+<li>The countdown timer is set to exactly <b>30 minutes</b>.</li>
 <li>Do not refresh, switch tabs repeatedly or minimise the browser during the examination.</li>
 <li>Your answers remain saved while moving between subjects.</li>
 <li>The exam submits automatically when the timer reaches zero.</li>
@@ -196,14 +196,12 @@ box.innerHTML=session.subjects.map(subject=>
 
 function launchExam(){
 
-    if(!session.startedAt){
+    session.durationSeconds=1800;
+    session.startedAt=new Date().toISOString();
 
-        session.startedAt=new Date().toISOString();
-
-        session.endTime=new Date(
-            Date.now()+session.durationSeconds*1000
-        ).toISOString();
-    }
+    session.endTime=new Date(
+        Date.now()+session.durationSeconds*1000
+    ).toISOString();
 
     session.status="in_progress";
     session.stage="exam";
