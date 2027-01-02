@@ -1735,7 +1735,10 @@ TIMER
 
 function startTimer() {
 
-    if (!session.endTime) {
+    if (
+        !session.endTime ||
+        Number(session.durationSeconds) !== EXAM_DURATION_SECONDS
+    ) {
 
         const start =
             session.startedAt
@@ -2868,7 +2871,8 @@ async function initializeExam() {
 
     if (
         !session.startedAt ||
-        !session.endTime
+        !session.endTime ||
+        Number(session.durationSeconds) !== EXAM_DURATION_SECONDS
     ) {
 
         const now =
@@ -4714,7 +4718,7 @@ MOBILE
 
 
             <div id="timer">
-                10:00
+                30:00
             </div>
 
         </div>
